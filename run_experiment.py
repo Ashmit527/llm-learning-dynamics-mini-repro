@@ -1,6 +1,4 @@
-# Step 3-4: SFT followed by off-policy DPO on Pythia-70M, probing the log-probability
-# of many response types every few updates (a small-scale version of Section 4 of the paper).
-#
+# SFT then off-policy DPO on Pythia-70M, logging log pi(y|x) of the probe responses every few steps
 #   python run_experiment.py --pipeline base     # SFT on (x, y+), then DPO
 #   python run_experiment.py --pipeline extend   # SFT on (x, y+) and (x, y-), then the same DPO
 import argparse, json, os, random, time

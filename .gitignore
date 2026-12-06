@@ -1,9 +1,7 @@
-# downloaded data and model cache (download.py fetches them again)
 data/*.gz
 data/models--*/
 results/verdicts.json
 results/*.txt
-# write-ups kept out of the code repo (attached to the proposal PDF instead)
 TUTORIAL.md
 VIDEO_SCRIPT.md
 site/

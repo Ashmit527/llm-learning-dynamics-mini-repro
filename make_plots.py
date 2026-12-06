@@ -1,5 +1,4 @@
-# Step 5: turn results/*.json into paper-style figures and a simple, automatic verdict per finding.
-#   python make_plots.py
+# plots the probe logs in results/ (mean +- std over seeds)
 import glob, json, os
 import numpy as np
 import matplotlib
@@ -22,7 +21,6 @@ LBL = {"y+": "y⁺ (trained answer)", "y-": "y⁻ (rejected answer)", "y+ gpts":
 
 def load(pipe):
     runs = [json.load(open(f, encoding="utf-8")) for f in sorted(glob.glob(os.path.join(R, f"{pipe}_seed*.json")))]
-    runs = [r for r in runs if r["args"]["seed"] != 99]
     if not runs:
         return None
     n = min(len(r["points"]) for r in runs)
@@ -44,20 +42,6 @@ def curve(ax, D, k, mask, rel, smooth=1):
         ax.fill_between(x, m - s, m + s, color=C[k], alpha=0.18, lw=0)
 
 
-def verdict_shape(y):
-    """Classify a mean curve: 'rise', 'fall', 'rise-then-fall', 'flat'."""
-    y = np.asarray(y); s0, end, mx, mn = y[0], y[-1], y.max(), y.min()
-    span = max(abs(mx - s0), abs(mn - s0), 1e-9)
-    imx = int(y.argmax())
-    if mx - s0 > 0.15 * span and mx - end > 0.15 * span and 0 < imx < len(y) - 1 and mx - end > 0.5:
-        return "rise-then-fall", imx
-    if end - s0 > 0.5:
-        return "rise", imx
-    if s0 - end > 0.5:
-        return "fall", imx
-    return "flat", imx
-
-
 base, ext = load("base"), load("extend")
 assert base is not None, "run run_experiment.py first"
 sft = base["stage"] == "sft"
@@ -65,7 +49,7 @@ dpo = base["stage"] == "dpo"
 dpo_m = dpo.copy(); dpo_m[np.where(sft)[0][-1]] = True      # include the last SFT point as the DPO start
 mean = lambda D, k, m: D["v"][k][:, m].mean(0)
 
-# ------------------------------ Figure A: SFT (findings 1-4) ------------------------------
+# SFT
 fig, axs = plt.subplots(1, 4, figsize=(17, 3.9))
 groups = [("(a) trained answer", ["y+"]),
           ("(b) similar answers", ["y-", "y+ gpts", "y+ gptf", "y- gpts", "y- gptf"]),
@@ -80,7 +64,7 @@ for ax, (t, ks) in zip(axs, groups):
 axs[0].set_ylabel("change in log π(y | xᵤ)  since start")
 fig.tight_layout(); fig.savefig(os.path.join(R, "fig_sft.png"), bbox_inches="tight"); plt.close(fig)
 
-# ------------------------------ Figure B: DPO (findings 5-6) ------------------------------
+# DPO
 fig, axs = plt.subplots(1, 4, figsize=(17, 3.9))
 for k in ["y+", "y-"]:
     curve(axs[0], base, k, dpo_m, rel=True)
@@ -88,7 +72,7 @@ for k in ["y- gpts", "y- gptf", "y+ gpts", "y+ gptf"]:
     curve(axs[1], base, k, dpo_m, rel=True)
 for k in ["y+ j!=u", "y+ test", "y hum", "y rnd"]:
     curve(axs[2], base, k, dpo_m, rel=True)
-# (d) per-token log-prob (average log pi per token) of the greedy output y* and of y+, absolute values
+# panel (d): per-token log pi of greedy output and y+
 from transformers import AutoTokenizer
 _tok = AutoTokenizer.from_pretrained("EleutherAI/pythia-70m")
 _sp = json.load(open(os.path.join(here, "data", "split.json"), encoding="utf-8"))
@@ -107,7 +91,7 @@ axs[3].set_ylabel("average log π per token")
 axs[0].set_ylabel("change in log π(y | xᵤ)  since DPO start")
 fig.tight_layout(); fig.savefig(os.path.join(R, "fig_dpo.png"), bbox_inches="tight"); plt.close(fig)
 
-# ------------------------------ Figure C: whole run, raw log-probs ------------------------------
+# whole run
 fig, ax = plt.subplots(figsize=(8.5, 4.2))
 for k in ["y+", "y-", "y+ test", "y+ j!=u", "y- gpts"]:
     curve(ax, base, k, np.ones_like(sft), rel=False)
@@ -115,7 +99,7 @@ ax.axvline(base["ep"][sft][-1], color="k", ls="--", lw=1); ax.text(base["ep"][sf
 ax.set_xlabel("epoch"); ax.set_ylabel("log π(y | xᵤ)  (sum over tokens)"); ax.legend(fontsize=8, frameon=False, ncol=2)
 fig.tight_layout(); fig.savefig(os.path.join(R, "fig_full.png"), bbox_inches="tight"); plt.close(fig)
 
-# ------------------------------ Figure D: Base vs Extend ------------------------------
+# base vs extend
 if ext is not None:
     fig, axs = plt.subplots(1, 3, figsize=(14, 3.9))
     for D, name, ls in [(base, "Base", "-"), (ext, "Extend", "--")]:
@@ -128,21 +112,8 @@ if ext is not None:
     axs[0].set_ylabel("log π(y | xᵤ)")
     fig.tight_layout(); fig.savefig(os.path.join(R, "fig_extend.png"), bbox_inches="tight"); plt.close(fig)
 
-# ------------------------------ automatic verdicts ------------------------------
-V = {}
-sh = {k: verdict_shape(mean(base, k, sft)) for k in base["v"] if k in LBL}
-shd = {k: verdict_shape(mean(base, k, dpo_m)) for k in base["v"] if k in LBL}
-d_sft = {k: float(mean(base, k, sft)[-1] - mean(base, k, sft)[0]) for k in LBL if k in base["v"]}
-d_dpo = {k: float(mean(base, k, dpo_m)[-1] - mean(base, k, dpo_m)[0]) for k in LBL if k in base["v"]}
-peak = {k: float(base["ep"][sft][sh[k][1]]) for k in sh}
-V["sft_shape"] = {k: sh[k][0] for k in sh}; V["sft_peak_epoch"] = peak; V["sft_change"] = d_sft
-V["dpo_shape"] = {k: shd[k][0] for k in shd}; V["dpo_change"] = d_dpo
-V["nseeds"] = base["nseeds"]
-if ext is not None:
-    fe = lambda D, k: float(D["v"][k][:, D["stage"] == "dpo"][:, -1].mean())
-    V["final_base"] = {k: fe(base, k) for k in ["y+", "y-", "greedy_tok"]}
-    V["final_extend"] = {k: fe(ext, k) for k in ["y+", "y-", "greedy_tok"]}
-V["samples"] = base["runs"][0]["samples"]
-json.dump(V, open(os.path.join(R, "verdicts.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
-for k in sh:
-    print(f"{k:12s} SFT {sh[k][0]:15s} peak@{peak[k]:4.1f} change {d_sft[k]:7.1f} | DPO {shd[k][0]:15s} change {d_dpo[k]:7.1f}")
+# start -> end change of each curve (base, mean over seeds)
+for k in LBL:
+    if k in base["v"]:
+        a, b = mean(base, k, sft), mean(base, k, dpo_m)
+        print(f"{k:12s} SFT {a[-1] - a[0]:8.1f}   DPO {b[-1] - b[0]:8.1f}")

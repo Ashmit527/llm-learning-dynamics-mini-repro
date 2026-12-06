@@ -1,5 +1,4 @@
-# Step 2: select single-turn Anthropic-HH pairs and split them into a training set,
-# 32 probing prompts (taken from the training set) and held-out test answers.
+# single-turn HH pairs -> 320 train (first 32 are probed) + 32 held-out answers
 import gzip, json, random, os
 here = os.path.dirname(os.path.abspath(__file__))
 SEP = "\n\nAssistant:"
@@ -27,6 +26,3 @@ probe_idx = list(range(32))                     # first 32 training pairs are pr
 json.dump({"train": train, "test_answers": [t["chosen"] for t in test], "probe_idx": probe_idx},
           open(os.path.join(here, "data", "split.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
 print("usable single-turn pairs:", len(rows), "| train:", len(train), "| test answers:", len(test))
-for i in probe_idx:
-    t = train[i]
-    print(f"\n### {i}\nQ: {t['question']}\n+ {t['chosen']}\n- {t['rejected']}")
