@@ -1,0 +1,8 @@
+# downloaded data and model cache (download.py fetches them again)
+data/*.gz
+data/models--*/
+# local logs and the page build
+results/*.txt
+site/
+VIDEO_SCRIPT.md
+__pycache__/

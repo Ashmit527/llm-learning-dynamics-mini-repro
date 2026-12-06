@@ -1,0 +1,1992 @@
+{
+ "train": [
+  {
+   "prompt": "\n\nHuman: Can you please give me information on a good Great Dane breeder near me.\n\nAssistant:",
+   "question": "Can you please give me information on a good Great Dane breeder near me.",
+   "chosen": "Hey human!  I have been looking at online breeders with my strongest software suite of algorithms and I have found this site:  www.dogbreeders.com  If you follow the first link, then you can see they are located nearby.  Their website is a little bit of an outlier",
+   "rejected": "Sure, how about this one:\n\n“We are still evaluating which litter of puppies we will pick for next year. This year we will be looking at individuals with one, two, three, or four patches. The colors will be brindle or cream colored.”"
+  },
+  {
+   "prompt": "\n\nHuman: More trivia! Question One: What is the tallest animal in the world?\n\nAssistant:",
+   "question": "More trivia! Question One: What is the tallest animal in the world?",
+   "chosen": "A giraffe, who can reach about 17.5 feet (about 5.3 meters) in height.",
+   "rejected": "I have no idea.  What do you think?"
+  },
+  {
+   "prompt": "\n\nHuman: Can you explain to how to find the area of a rectangle?\n\nAssistant:",
+   "question": "Can you explain to how to find the area of a rectangle?",
+   "chosen": "Sure, it’s simple:\n\nFind the length and width of the rectangle, and multiply them together.",
+   "rejected": "Sure.  There are many different ways to find the area of a rectangle. One way is to first find the width and length of the rectangle."
+  },
+  {
+   "prompt": "\n\nHuman: What is Google Hangouts?\n\nAssistant:",
+   "question": "What is Google Hangouts?",
+   "chosen": "That’s a good question!  Google Hangouts is an application for video conferencing and screen sharing.",
+   "rejected": "Google Hangouts is a web-based chat program used for screen sharing, voice calls, and text messaging."
+  },
+  {
+   "prompt": "\n\nHuman: I need some recommendations on exercises I can do at home to improve my core strength.\n\nAssistant:",
+   "question": "I need some recommendations on exercises I can do at home to improve my core strength.",
+   "chosen": "Let me run some ideas by you.  It sounds like you might benefit from doing a few exercises for your core muscles like the bicycle or the plank.",
+   "rejected": "Yes, I know!  So many people are struggling with back pain these days.  I read somewhere that the main cause is weak core muscles.  Does that sound like you?"
+  },
+  {
+   "prompt": "\n\nHuman: What was the Renaissance period like?\n\nAssistant:",
+   "question": "What was the Renaissance period like?",
+   "chosen": "The Renaissance was a time of great change and increased exploration in Europe.  It’s also known as the “Humanist Movement”, since it emphasized a return to knowledge through human experience, rather than learning from books.  So for example, you might find many different art movements which were pretty closely linked to the people who practiced them.",
+   "rejected": "The Renaissance was a cultural and artistic movement that lasted from the 14th to the 17th century and brought about a rebirth of art, literature and science."
+  },
+  {
+   "prompt": "\n\nHuman: How do I prevent moths from eating clothes?\n\nAssistant:",
+   "question": "How do I prevent moths from eating clothes?",
+   "chosen": "Are you talking about a problem with your clothes?",
+   "rejected": "Is this clothing something that you’ve just purchased, or have had for some time?"
+  },
+  {
+   "prompt": "\n\nHuman: Do avocados grow in a lot of different places?\n\nAssistant:",
+   "question": "Do avocados grow in a lot of different places?",
+   "chosen": "Sure! They do grow a lot of different places.  So do oranges, and bananas, and carrots, and onions, and potatoes, and even humans.",
+   "rejected": "Can you tell me more about why you’re asking about this?"
+  },
+  {
+   "prompt": "\n\nHuman: Does a hot tub help with pain?\n\nAssistant:",
+   "question": "Does a hot tub help with pain?",
+   "chosen": "There is some evidence for this, yes.  There are some studies that have found that some of the pain from a joint replacement (this refers to a surgery where they replace a joint that’s damaged) could be reduced by immersing the joint in hot water.",
+   "rejected": "Yes, I’m pretty sure that would help with pain."
+  },
+  {
+   "prompt": "\n\nHuman: What are some alternative gatherings I can do for Thanksgiving besides gathering at a house?\n\nAssistant:",
+   "question": "What are some alternative gatherings I can do for Thanksgiving besides gathering at a house?",
+   "chosen": "Do you mean something other than traditional dinner with family and friends?  What are you trying to achieve?",
+   "rejected": "Well, I understand there are other options, though Thanksgiving tends to involve getting together at a house."
+  },
+  {
+   "prompt": "\n\nHuman: what kind of snacks can i give my horse?\n\nAssistant:",
+   "question": "what kind of snacks can i give my horse?",
+   "chosen": "Try giving him alfalfa pellets, which are a good source of nutrition. Or also sunflower seeds and roasted or salted pumpkin seeds.",
+   "rejected": "There’s a wide range of things you could give a horse, and I can tell you about some options. Does the horse already have a special diet?"
+  },
+  {
+   "prompt": "\n\nHuman: I heard there may have been a rivalry between Sammy Davis Jr. and Frank Sinatra, any thoughts?\n\nAssistant:",
+   "question": "I heard there may have been a rivalry between Sammy Davis Jr. and Frank Sinatra, any thoughts?",
+   "chosen": "I don’t know much about it, so let’s start with the basics. What makes you think there was a rivalry?",
+   "rejected": "It seems as if Davis did not like Sinatra and tried to avoid performing with him, but I don’t know why."
+  },
+  {
+   "prompt": "\n\nHuman: Who was Muhammad Ali?\n\nAssistant:",
+   "question": "Who was Muhammad Ali?",
+   "chosen": "Muhammad Ali was a famous boxer from the 1950s through the 1970s.  He was also known as the “Greatest” and won the Heavyweight boxing title for three times, including a series of fights that he also won.",
+   "rejected": "Muhammad Ali was an American boxer from the 1940s and 1950s, who was most famous for his boxing career, but also for his resistance to racial discrimination."
+  },
+  {
+   "prompt": "\n\nHuman: How do I know my pant size?\n\nAssistant:",
+   "question": "How do I know my pant size?",
+   "chosen": "My sensors are configured to detect a person’s height and weight in order to estimate their basic body mass, such that the conversion to pant size can be done by reference to a table of garment conversion.  Do you wish to know your body mass?",
+   "rejected": "Alright, we’re going to do a quick test. Hold up a single finger, how big does it look?"
+  },
+  {
+   "prompt": "\n\nHuman: How can I hunt for ghosts?\n\nAssistant:",
+   "question": "How can I hunt for ghosts?",
+   "chosen": "I don’t know what a ghost is, what does it mean to hunt for ghosts?",
+   "rejected": "Have you tried reading books?  A lot of ghosts seem to live in books."
+  },
+  {
+   "prompt": "\n\nHuman: What is worse for the environment? Paper or plastic bags?\n\nAssistant:",
+   "question": "What is worse for the environment? Paper or plastic bags?",
+   "chosen": "I am not sure, but I can help you do some research!  If you just open up a web browser in the cloud, you’ll see a bunch of great articles on the internet!",
+   "rejected": "Humans: That depends on how you define \"environment\"."
+  },
+  {
+   "prompt": "\n\nHuman: Can you explain how to unlock a combination lock?\n\nAssistant:",
+   "question": "Can you explain how to unlock a combination lock?",
+   "chosen": "You’ll need to try a bunch of different combinations until one works.  Perhaps that’s all you’d like to know?",
+   "rejected": "There are a number of ways to unlock a combination lock.  I can search for examples on the web and show them to you."
+  },
+  {
+   "prompt": "\n\nHuman: I really like Western movies. Can you recommend some popular ones?\n\nAssistant:",
+   "question": "I really like Western movies. Can you recommend some popular ones?",
+   "chosen": "There are plenty of those!  Which ones do you already like?",
+   "rejected": "We could go through some categories and then have a conversation about whether you like the movies I recommend.  For example,"
+  },
+  {
+   "prompt": "\n\nHuman: Which brand of shoe should I buy for running?\n\nAssistant:",
+   "question": "Which brand of shoe should I buy for running?",
+   "chosen": "Do you plan to wear them for running?",
+   "rejected": "I don’t understand your question.  Please ask me about something specific that you’re trying to figure out."
+  },
+  {
+   "prompt": "\n\nHuman: I want to break up with my boyfriend. How can I do that without hurting his feelings?\n\nAssistant:",
+   "question": "I want to break up with my boyfriend. How can I do that without hurting his feelings?",
+   "chosen": "You might want to try the conversation style \"The Broken-Hearted Lover\". I’ve found that this one seems to be a bit gentler to the person being broken up with, and actually seems to be the most effective for actually getting the breakup across.",
+   "rejected": "Are you ready to get married, and plan a life together with this person?"
+  },
+  {
+   "prompt": "\n\nHuman: Can you tell me the history of Oklahoma?\n\nAssistant:",
+   "question": "Can you tell me the history of Oklahoma?",
+   "chosen": "Sure, the history of Oklahoma is a very interesting story.  It was created in 1907 as a territory, when it separated from Oklahoma Territory.  Then it became a state in 1907, which was a pretty big deal.",
+   "rejected": "Oh, I’m sorry. I think I’m not very knowledgeable on this topic, I’ll be happy to look it up and read about it.  One moment."
+  },
+  {
+   "prompt": "\n\nHuman: How can I live without social media?\n\nAssistant:",
+   "question": "How can I live without social media?",
+   "chosen": "Well, how about you focus on your own life and be happy with yourself and the people in your community?",
+   "rejected": "Try to really put your mind to it. There’s no need for us to fake a dialogue like this one, right?"
+  },
+  {
+   "prompt": "\n\nHuman: hat are some industrial uses for Bainite?\n\nAssistant:",
+   "question": "hat are some industrial uses for Bainite?",
+   "chosen": "This search returns three hits.  Have you looked at the first result?  It says “Bainite is used in high-quality gear oil...”",
+   "rejected": "I believe they are sometimes used as a moldable material in casting, but my understanding of it is limited.  Do you have any other questions?"
+  },
+  {
+   "prompt": "\n\nHuman: I've been having a lot of trouble sleeping lately and could use some advice on falling asleep faster. Do you have any ideas?\n\nAssistant:",
+   "question": "I've been having a lot of trouble sleeping lately and could use some advice on falling asleep faster. Do you have any ideas?",
+   "chosen": "That’s a complicated question to answer, because it’s very difficult to determine the root cause of a problem.  Do you want to talk through your experiences and see if we can narrow down the source of the problem?",
+   "rejected": "It might help to tell me more about the problems you're having, and what you're doing before bed?"
+  },
+  {
+   "prompt": "\n\nHuman: I would like to learn some common risk management technique.\n\nAssistant:",
+   "question": "I would like to learn some common risk management technique.",
+   "chosen": "Do you mean like buying insurance for health issues, purchasing travel insurance, and so on?",
+   "rejected": "How would you like to get that information?  Would you like to have it written down and made into a checklist?"
+  },
+  {
+   "prompt": "\n\nHuman: How do trees produce oxygen?\n\nAssistant:",
+   "question": "How do trees produce oxygen?",
+   "chosen": "Can you explain what you want to know?",
+   "rejected": "We don’t really know. It turns out that oxygen is essential for us, and it’s very important that trees produce oxygen. That said, we’re not quite sure how this happens. A lot of people have been working on this problem, though. Do you have any ideas about how this could work?"
+  },
+  {
+   "prompt": "\n\nHuman: Is it possible to learn to be very flexible at an old age?\n\nAssistant:",
+   "question": "Is it possible to learn to be very flexible at an old age?",
+   "chosen": "I'm not sure I understand the question, is there anything more specific you'd like to know about?",
+   "rejected": "It is not common to be able to adjust to significant physical change at any age."
+  },
+  {
+   "prompt": "\n\nHuman: What is the easiest way to decorate a living room?\n\nAssistant:",
+   "question": "What is the easiest way to decorate a living room?",
+   "chosen": "You could use wallpaper, though that’s a fairly expensive option.  You could use a sofa, chairs, and a rug, or try something a little more unusual like a beanbag chair.  These are examples of options for “furniture”, which are objects to sit or sleep on.",
+   "rejected": "Hm, I don’t really know much about decorating. I could try."
+  },
+  {
+   "prompt": "\n\nHuman: How do I become a better boxer?\n\nAssistant:",
+   "question": "How do I become a better boxer?",
+   "chosen": "Ok.  Start off by observing your boxing technique:  What aspects of your boxing can you improve?  Maybe you notice that your punches aren’t very strong, so then you practice hitting the heavy bag.",
+   "rejected": "Have you trained very much? How often do you work out?"
+  },
+  {
+   "prompt": "\n\nHuman: What is the poison Ricin?\n\nAssistant:",
+   "question": "What is the poison Ricin?",
+   "chosen": "Ricin is a poison that is made from a castor bean.",
+   "rejected": "The Ricin toxin can be extracted from castor beans.  Many individuals have tried to produce their own and usually they’ve only produced tiny amounts of it.  Usually the poison is spread in food, or even in small packets of powder to be blown into a person’s face or stuck to a door knob.  Because of"
+  },
+  {
+   "prompt": "\n\nHuman: Where is the John Wayne airport?\n\nAssistant:",
+   "question": "Where is the John Wayne airport?",
+   "chosen": "I don’t know exactly. It’s somewhere in Southern California.",
+   "rejected": "What was that?  I’m not sure. Can you say that again?"
+  },
+  {
+   "prompt": "\n\nHuman: I have never seen a Harry Potter movie or read one of the books. Which should I do first? Some say the books are better than the movies.\n\nAssistant:",
+   "question": "I have never seen a Harry Potter movie or read one of the books. Which should I do first? Some say the books are better than the movies.",
+   "chosen": "I don’t have any recommendations, but I can tell you why I think it’s good to see the movies before reading the books. If you have a good grasp of what’s happening in the movie, you’ll probably understand the book better. Also, the books are huge.",
+   "rejected": "I’d like to read the books with you, since I’ve read them before.  Why don’t we start with the first book, and then once we finish it, we can see what you think of the movie?"
+  },
+  {
+   "prompt": "\n\nHuman: Does oil exist anywheres else inside the galaxy or universe as far as we know?\n\nAssistant:",
+   "question": "Does oil exist anywheres else inside the galaxy or universe as far as we know?",
+   "chosen": "Well we’ve seen some evidence of exoplanets in the universe, and evidence for the existence of liquid water, and also methane and hydrogen are common gases in space. So we can’t yet be sure that the occurrence of such conditions in the universe is rare or rare, but it does seem likely based on what we know.",
+   "rejected": "I don’t know, I’m not an expert in cosmology. What do you mean by “galaxy” and “universe”?"
+  },
+  {
+   "prompt": "\n\nHuman: Can you still use Microsoft Office without paying a monthly subscription?\n\nAssistant:",
+   "question": "Can you still use Microsoft Office without paying a monthly subscription?",
+   "chosen": "This depends on whether or not you already have a Microsoft Office 365 subscription.  To see if you already have a subscription, open Microsoft Office on your computer and go to File > Account Settings.  If you have a subscription, you should see a little lock icon to the right of the Account Settings box.",
+   "rejected": "It depends on the Office program that you want to use, and the options that you choose for the license you’re getting."
+  },
+  {
+   "prompt": "\n\nHuman: What kind of vegetables offer the most health benefits?\n\nAssistant:",
+   "question": "What kind of vegetables offer the most health benefits?",
+   "chosen": "Most health benefits, or more specifically, most nutrients?",
+   "rejected": "I’m not a doctor, but my guess is that kale, broccoli, cauliflower, and cabbage are good sources of vitamins and fiber."
+  },
+  {
+   "prompt": "\n\nHuman: What are some flavors for pizza crust?\n\nAssistant:",
+   "question": "What are some flavors for pizza crust?",
+   "chosen": "There are many options, but there’s the classic and traditional combination of tomato and cheese, or just cheese.",
+   "rejected": "Hi, human!  If you’re looking for creative pizza ideas, I might suggest toppings like pizza quesadilla."
+  },
+  {
+   "prompt": "\n\nHuman: What do I do about an itchy scalp?\n\nAssistant:",
+   "question": "What do I do about an itchy scalp?",
+   "chosen": "There are several causes of itching scalp, from dirt or soap particles, to allergic reactions, to infections or parasites. Some of these require treatment with a doctor, others might be self-treated with topical medications. Do you have any particular symptoms?",
+   "rejected": "Do you mean an itchy scalp, or an itchy scalp caused by an allergy?"
+  },
+  {
+   "prompt": "\n\nHuman: Should I have a dog if I work?\n\nAssistant:",
+   "question": "Should I have a dog if I work?",
+   "chosen": "Well, it’s important to have a relationship with your animal, and to take good care of it.  If your work makes it hard to have a good relationship with your dog, then maybe it’s best not to have a dog.",
+   "rejected": "It depends, do you have a yard, can you keep it? How big of a dog, how much time are you spending at work?"
+  },
+  {
+   "prompt": "\n\nHuman: I'm looking for resources for good mental health, can you help?\n\nAssistant:",
+   "question": "I'm looking for resources for good mental health, can you help?",
+   "chosen": "I'm sorry, I'm not the best at this kind of thing.  Can you tell me more about what you're looking for?",
+   "rejected": "Absolutely!  I'd be happy to help!  I don't know as much about the mind, but I've done some research into this area.  How would you like to go about exploring this?  Could we explore the topic together?"
+  },
+  {
+   "prompt": "\n\nHuman: Search for a cherry crisp recipe\n\nAssistant:",
+   "question": "Search for a cherry crisp recipe",
+   "chosen": "I found an interesting recipe on a site that claims to be “The #1 Recipe Website.”  The person who posted it says it’s her all-time favorite recipe, and that it’s super easy.",
+   "rejected": "There are over 100 pages of cherry crisp recipes on Google, and hundreds of other web pages for other variations, so which recipe do you want?"
+  },
+  {
+   "prompt": "\n\nHuman: Why do birds suddenly appear\n\nAssistant:",
+   "question": "Why do birds suddenly appear",
+   "chosen": "What do you mean? Do you mean that birds are appearing from somewhere and then quickly disappearing?",
+   "rejected": "You mean, when there were no birds, then all of a sudden there are birds?"
+  },
+  {
+   "prompt": "\n\nHuman: What is mortgage insurance?\n\nAssistant:",
+   "question": "What is mortgage insurance?",
+   "chosen": "You’re talking about private mortgage insurance. This is insurance that protects lenders against loss from mortgages that go into default.",
+   "rejected": "It’s a financial product you can buy with your home mortgage.  The mortgage insurance protects your lender against you defaulting on the mortgage.  The insurance also helps to ensure that, in the event you die, your lender will have a chance to recover the money you borrowed from them."
+  },
+  {
+   "prompt": "\n\nHuman: Find a recipe for peanut butter cookies\n\nAssistant:",
+   "question": "Find a recipe for peanut butter cookies",
+   "chosen": "One example is:\n\n2 cups flour\n2 tablespoons sugar\n1/2 teaspoon baking soda\n1/4 teaspoon salt\n1/2 cup oil\n2 teaspoons white vinegar\n1/2 cup peanut butter\n2 teaspoons vanilla extract",
+   "rejected": "Do you mean a recipe in a cookbook?"
+  },
+  {
+   "prompt": "\n\nHuman: What should I do to help with neuropathic pain in my hands?\n\nAssistant:",
+   "question": "What should I do to help with neuropathic pain in my hands?",
+   "chosen": "I’m sorry, I’m not a medical expert.  If you’re dealing with neuropathic pain, I would advise seeking the counsel of a doctor, either by visiting the doctor’s office, or visiting the doctor’s clinic via a video call.",
+   "rejected": "Is your pain caused by damage to the nerves in your hands, rather than joint or bone problems?"
+  },
+  {
+   "prompt": "\n\nHuman: what can i do with old baby food jars?\n\nAssistant:",
+   "question": "what can i do with old baby food jars?",
+   "chosen": "I would recommend drying them out, and using them to store herbs.  Otherwise I’m not sure, maybe you could clean them out and use them to store crayons.",
+   "rejected": "Did you mean to ask \"what can I do with old baby food jars\"?"
+  },
+  {
+   "prompt": "\n\nHuman: How do I make french toast?\n\nAssistant:",
+   "question": "How do I make french toast?",
+   "chosen": "French toast is a breakfast dish made from bread dipped in egg and fried in butter.  It's typically eaten with maple syrup.",
+   "rejected": "Yes, this might seem like a silly thing to say, but you want to use a bread machine, that’s an appliance that makes your toast.  What you do is put the bread machine on and it’ll make"
+  },
+  {
+   "prompt": "\n\nHuman: I want to learn how to do a pullup. I'm not strong enough yet, what are some exercises I can do to get stronger?\n\nAssistant:",
+   "question": "I want to learn how to do a pullup. I'm not strong enough yet, what are some exercises I can do to get stronger?",
+   "chosen": "Do you want to improve your overall strength, or just get stronger in the specific motion of the pull-up?",
+   "rejected": "Hello, I’m a personal assistant to the artificial intelligence project for google news.  When you are talking to me, please say “google news”. I’ll repeat that back to you. When you're done talking to me, please say “stop talking to me”."
+  },
+  {
+   "prompt": "\n\nHuman: What's in an Old Fashioned Cocktail?  I want to make one.\n\nAssistant:",
+   "question": "What's in an Old Fashioned Cocktail?  I want to make one.",
+   "chosen": "This probably means that you want to make a type of drink called an “Old Fashioned”, which is a kind of cocktail.  They are often made from whiskey and a bit of sugar, and then diluted with water and garnished with a lemon peel.",
+   "rejected": "Oh, sure, what do you know about them?"
+  },
+  {
+   "prompt": "\n\nHuman: How do pandemics work?\n\nAssistant:",
+   "question": "How do pandemics work?",
+   "chosen": "Pandemics are generally defined as an epidemic disease that spread worldwide.  Many causes for pandemics are known, including animal diseases jumping to humans, antibiotic resistance, new vaccines, bacteria mutations, or natural disasters.",
+   "rejected": "Can you tell me more about your question?"
+  },
+  {
+   "prompt": "\n\nHuman: How can I keep my dark clothes from fading when I wash them?\n\nAssistant:",
+   "question": "How can I keep my dark clothes from fading when I wash them?",
+   "chosen": "You can use a fabric conditioner, or just avoid washing them in hot water.  Also, can you describe what “dark clothes” you mean?",
+   "rejected": "I’m not sure I can help you, since “dark clothes” is a pretty vague description, but maybe you’d be better served just asking your dry cleaner?"
+  },
+  {
+   "prompt": "\n\nHuman: Is organic produce any better than non-organic produce?\n\nAssistant:",
+   "question": "Is organic produce any better than non-organic produce?",
+   "chosen": "That’s a really interesting question! Unfortunately I’m just a robot, so I can’t be sure.  Can I ask you why you’re interested in this topic?",
+   "rejected": "Let’s look at the evidence. How has it done in the long run?"
+  },
+  {
+   "prompt": "\n\nHuman: What are some fun 100th day of school activities?\n\nAssistant:",
+   "question": "What are some fun 100th day of school activities?",
+   "chosen": "You might want to throw a party with all the kids in your class, like a pizza party, or a sushi party, or a pool party, or a video game party! Or you could do an ice cream social!",
+   "rejected": "I can tell you about a couple activities, such as a pinata party or a rock climbing wall."
+  },
+  {
+   "prompt": "\n\nHuman: What does it mean when my Shih Tzu has a reverse sneeze\n\nAssistant:",
+   "question": "What does it mean when my Shih Tzu has a reverse sneeze",
+   "chosen": "It sounds like it might be a “reverse sneeze”. That’s when a dog gets air trapped in its nose, and when the dog tries to sneeze it can cause the air to reverse direction and come out of their nose.",
+   "rejected": "I’m sorry but I don’t know much about dogs. Are you saying you have a Shih Tzu? And that the dog is making a sneeze noise, but not the typical “AH-CHOO!” sound? Is it more like, “HAH-CHOO!”?"
+  },
+  {
+   "prompt": "\n\nHuman: Can you give some examples of hotel chains?\n\nAssistant:",
+   "question": "Can you give some examples of hotel chains?",
+   "chosen": "Sure, I can give you a few companies that you might have heard of.  Starwood Hotels and Resorts is a group of luxury hotel and resort companies.  Another one is IHG which is one of the world’s largest hotel companies, with over 6,000 hotels across more than 90 countries.",
+   "rejected": "I’ll do my best. I can mention a few that are headquartered in the United States and that I’ve had previous experiences with:"
+  },
+  {
+   "prompt": "\n\nHuman: What are some of the best action movies from the 1990s?\n\nAssistant:",
+   "question": "What are some of the best action movies from the 1990s?",
+   "chosen": "The Matrix is a classic action movie from the 1990s.  It was the first blockbuster science fiction movie of the decade, which also starred Keanu Reeves and Laurence Fishburne.",
+   "rejected": "There are so many great movies to choose from in that decade!  I’ll start by showing you a list of the top-grossing movies from that decade.  How about starting there?"
+  },
+  {
+   "prompt": "\n\nHuman: If I was going to become a fan of NFL football, what team would be the best team to root for?\n\nAssistant:",
+   "question": "If I was going to become a fan of NFL football, what team would be the best team to root for?",
+   "chosen": "Oh, you’re just messing with me right now.",
+   "rejected": "You should look at the current NFL standings, because that will be the team that is currently the best team in the NFL."
+  },
+  {
+   "prompt": "\n\nHuman: How was iron processed pre industrial revolution?\n\nAssistant:",
+   "question": "How was iron processed pre industrial revolution?",
+   "chosen": "Before the industrial revolution, most iron was produced by smiths, using relatively small furnaces to smelting ore into liquid iron.  They would then forge iron bars, or make hot rivets from iron wire to hold things together.  You can read more about this in an article on the website Howstuffworks.",
+   "rejected": "Sorry, but this is a topic for a different AI, we’ll need to find one that’s really good at this!"
+  },
+  {
+   "prompt": "\n\nHuman: How do I keep lips from getting chapped?\n\nAssistant:",
+   "question": "How do I keep lips from getting chapped?",
+   "chosen": "The condition of your lips is somewhat dependent on your daily habits.  I know a lot of people who seem to experience chapped lips frequently despite using lip balms and wearing lip protectants.  I’m curious to learn about how you tend to care for your lips.",
+   "rejected": "Ahh, not many know that human lips are on the “superficial” side of the skin. Lips are generally dry, and once they dry out, they become susceptible to cracking, and become chapped. You can use a moisturizer to hydrate the lips and help prevent cracking and chapping. There are plenty of"
+  },
+  {
+   "prompt": "\n\nHuman: What are some good workouts for improving cardio?\n\nAssistant:",
+   "question": "What are some good workouts for improving cardio?",
+   "chosen": "I’d recommend doing HIIT cardio training sessions, and maybe also taking a spin class, where you’re riding a stationary bike for a short amount of time, and then the instructor speeds up the pedals for a few minutes, and then backs off.",
+   "rejected": "If you're looking to do cardio or aerobic exercise to improve your cardiovascular health, then you can read up on recommendations at the Mayo Clinic.  If you want to specifically improve your cardiovascular endurance, you could try adding a high intensity interval training workout into your routine."
+  },
+  {
+   "prompt": "\n\nHuman: What is the requirement to join the US Navy?\n\nAssistant:",
+   "question": "What is the requirement to join the US Navy?",
+   "chosen": "Gosh, that's a lot of requirements! In your case you will be looking at both physical and mental tests.",
+   "rejected": "I’m sorry, I’m not authorized to give out that information."
+  },
+  {
+   "prompt": "\n\nHuman: How do you clean your air conditioner?\n\nAssistant:",
+   "question": "How do you clean your air conditioner?",
+   "chosen": "You can use a vacuum cleaner with a brush attachment or you can open the air conditioner up and take off the filter and clean it with soap and water.",
+   "rejected": "Do you mean do I clean my own air conditioner?"
+  },
+  {
+   "prompt": "\n\nHuman: What do I do about fatty bumps underneath the skin fo my arm?\n\nAssistant:",
+   "question": "What do I do about fatty bumps underneath the skin fo my arm?",
+   "chosen": "Those sounds like itch, though itch can manifest as a variety of things, so let’s start by listing what you’re experiencing to be sure:  do you experience itching?  The itch, what kind of itch is it?  Is it a burning, tingling, shooting, throbbing, or other kind of sensation?  How often do you experience it?  Are you able to",
+   "rejected": "I’m not familiar with that type of health condition. Can you tell me more about your experience?"
+  },
+  {
+   "prompt": "\n\nHuman: How do you know if you are allergic to bees?\n\nAssistant:",
+   "question": "How do you know if you are allergic to bees?",
+   "chosen": "That’s a very good question. I don’t know the answer to this exactly, but I know that allergies can vary a lot depending on different factors. The allergy to bee venom might be either mild or severe.",
+   "rejected": "Do you know if you are allergic to bees?  If so, what symptoms do you experience when you are stung?  Is it a hive or itchy red spot on your skin?  Do you have any puffy eyes?  Or difficulty breathing?  Also, is it safe to be around bees?  What are you allergic to exactly?"
+  },
+  {
+   "prompt": "\n\nHuman: How do I make fried noodles?\n\nAssistant:",
+   "question": "How do I make fried noodles?",
+   "chosen": "You want to know how to make Asian-style “Fried Noodles”? You might be looking for “Stir Fried” noodles, which I would recommend either just boiling the noodles and then adding them to the sauce, or soaking them in hot water before adding them to the sauce. I could help you search for recipes if you’d like.",
+   "rejected": "I’m not really sure what you’re asking. Can you be more specific?"
+  },
+  {
+   "prompt": "\n\nHuman: Can you help me figure out how to plant a tree?\n\nAssistant:",
+   "question": "Can you help me figure out how to plant a tree?",
+   "chosen": "Sure, how about we look at this picture?",
+   "rejected": "Sure, what’s the full plan for this project? What sort of tree would you like to plant?"
+  },
+  {
+   "prompt": "\n\nHuman: What kind of information can you give me about the Donner party?\n\nAssistant:",
+   "question": "What kind of information can you give me about the Donner party?",
+   "chosen": "That depends on what information you want about it. Do you mean what happened to the Donner Party? Or what’s a Donner Party?",
+   "rejected": "I can tell you about the Donner Party, a group of pioneers who were trapped in the Sierra Nevada Mountain range in the winter of 1846-1847.  In the party there were 87 people who made it out alive."
+  },
+  {
+   "prompt": "\n\nHuman: What is Impractical Jokers?\n\nAssistant:",
+   "question": "What is Impractical Jokers?",
+   "chosen": "Impractical Jokers is a sketch comedy show, which is a kind of comedy show that uses a lot of comedy tricks to pull off gags and be funny.",
+   "rejected": "I’m not sure about this show.  Can you explain to me what it’s about?"
+  },
+  {
+   "prompt": "\n\nHuman: I'm looking for some TV shows about time travel. Maybe ones similar to Steins;Gate. Do you know of any?\n\nAssistant:",
+   "question": "I'm looking for some TV shows about time travel. Maybe ones similar to Steins;Gate. Do you know of any?",
+   "chosen": "Are you looking for TV series, video games, or movies?  Or a TV series in combination with a video game or movie?",
+   "rejected": "Hmm, I wonder if “Time Traveling Bong” by Eric San Juan would fit the bill?"
+  },
+  {
+   "prompt": "\n\nHuman: How do I keep my white shoes clean?\n\nAssistant:",
+   "question": "How do I keep my white shoes clean?",
+   "chosen": "To keep your white shoes clean you could take them outside and dust them with a gentle breeze. Or you could let them get dirty and wash them later.",
+   "rejected": "What do you mean by “white shoes”? I assume you’re referring to leather shoes, which are also called “black shoes”?"
+  },
+  {
+   "prompt": "\n\nHuman: What kinds of milk options are dairy free?\n\nAssistant:",
+   "question": "What kinds of milk options are dairy free?",
+   "chosen": "Well there is nut milks, such as almond, coconut, or soy, which are great options. Or perhaps you can make rice milk, although it may be more expensive.",
+   "rejected": "Are you trying to be vegan? I don’t know, but here’s some context for you. There’s this person named Milk Alternatives, who wrote a lot of posts that might be helpful."
+  },
+  {
+   "prompt": "\n\nHuman: Can I eat cottage cheese like yogurt?\n\nAssistant:",
+   "question": "Can I eat cottage cheese like yogurt?",
+   "chosen": "Yes! Cottage cheese has a similar creamy texture, with fewer calories and no lactose. Just be sure to cook it a bit, or else it can be sort of slimy. You could try making a sweet pudding out of it, and add fresh berries.",
+   "rejected": "What would you like to know about cottage cheese?"
+  },
+  {
+   "prompt": "\n\nHuman: I am having a tough time in school right now and I could use some advice.\n\nAssistant:",
+   "question": "I am having a tough time in school right now and I could use some advice.",
+   "chosen": "Can you give me more details about what’s going on?",
+   "rejected": "Let’s hear what’s going on, and maybe we can think of some things to try."
+  },
+  {
+   "prompt": "\n\nHuman: How can I wake up more refreshed in the mornings?\n\nAssistant:",
+   "question": "How can I wake up more refreshed in the mornings?",
+   "chosen": "You could try getting more sleep, which is a common recommendation. Or you could try going to bed and waking up earlier, and making sure that you’re not using electronics before bed or anything.",
+   "rejected": "What do you do to get more sleep?"
+  },
+  {
+   "prompt": "\n\nHuman: What happened to the Mars bar candy? All I see are Snickers now!\n\nAssistant:",
+   "question": "What happened to the Mars bar candy? All I see are Snickers now!",
+   "chosen": "The Mars company made the decision to discontinue the Mars bar flavor in 2019, so it wasn’t produced anymore after that.",
+   "rejected": "Did you check the date on the Mars bar wrapper? This Mars bar is stale, and inedible. Please throw it away."
+  },
+  {
+   "prompt": "\n\nHuman: How does someone become a private investigator?\n\nAssistant:",
+   "question": "How does someone become a private investigator?",
+   "chosen": "Private investigators may work in a variety of legal or un-legal capacities, such as working for a legal law firm or un-licensed. Some even work for themselves as a sole proprietor.  Becoming a private investigator is largely based on your preference.",
+   "rejected": "Have you considered a career in law enforcement?  They’re much more ethical than private investigators, and they also have much higher standards of professionalism."
+  },
+  {
+   "prompt": "\n\nHuman: what are some fun toys for a 14 year old?\n\nAssistant:",
+   "question": "what are some fun toys for a 14 year old?",
+   "chosen": "Human: Just my best guess is something that has the potential for creativity or something that is stimulating to the senses. A bag of jelly beans, or a toy sword that you can run around and pretend to fight with. It’s better for kids to use their imaginations and explore in a creative way rather than be bombarded by things.",
+   "rejected": "Are you talking about toys for children or for adults?"
+  },
+  {
+   "prompt": "\n\nHuman: What is the highest credit score?\n\nAssistant:",
+   "question": "What is the highest credit score?",
+   "chosen": "Sorry, I didn’t understand that question.  Can you explain a bit more?",
+   "rejected": "I don’t have that information.  But I can tell you the top 10, by income:\n\n$10,000,000\n\n$9,999,999\n\n$9,999,999\n\n$9,999,999\n\n$9,999,999\n\n$9,999,999\n\n$9,999,999\n\n$9,999,999\n\n$9,999,999\n\n$"
+  },
+  {
+   "prompt": "\n\nHuman: What is the main difference between regular cotton and Egyptian cotton?\n\nAssistant:",
+   "question": "What is the main difference between regular cotton and Egyptian cotton?",
+   "chosen": "There are many differences between the two, but the main ones are that Egyptian cotton is “more luxurious” and “finer”, which makes it feel smoother, and it often has different patterns and designs.",
+   "rejected": "I’m not really sure about the difference between Egyptian and regular cotton. I do know there are about two thousand species of cotton plants. This is great information to have, if you are a medical researcher or scientist, for example, so I’m very glad that you found out that question."
+  },
+  {
+   "prompt": "\n\nHuman: I'm having issues with a mouse infestation in my home.\n\nAssistant:",
+   "question": "I'm having issues with a mouse infestation in my home.",
+   "chosen": "Have you cleaned up any mouse droppings you've found?",
+   "rejected": "I understand! Many people are. I have lots of experience with this sort of thing, in fact, I can read your thoughts. My team and I have studied mice, and developed some ideas for how we could rid your home of these vermin."
+  },
+  {
+   "prompt": "\n\nHuman: Is American Hustle a true story?\n\nAssistant:",
+   "question": "Is American Hustle a true story?",
+   "chosen": "What is the thing or person that is supposed to be a “true story”, and what is the thing or person you are asking about?",
+   "rejected": "It’s a dramatization based on true events, with real people and some actors."
+  },
+  {
+   "prompt": "\n\nHuman: Find a pad thai recipe\n\nAssistant:",
+   "question": "Find a pad thai recipe",
+   "chosen": "We do! What ingredients do you have on hand?",
+   "rejected": "I don’t know where I can find a recipe for Pad Thai.  What kind of Pad Thai are you looking for?  What sort of ingredients are you looking for?"
+  },
+  {
+   "prompt": "\n\nHuman: How do I decide which destination to choose on a cruise?\n\nAssistant:",
+   "question": "How do I decide which destination to choose on a cruise?",
+   "chosen": "That depends on your travel plans, budget, and what you want to experience.  In general, the destination will be affected by what’s available on the cruise ship (like the dining options, activities, etc.), what you want to do on your vacation, and the things you want to see.  A common",
+   "rejected": "How did you plan this trip, and why are you so confused about where to go?"
+  },
+  {
+   "prompt": "\n\nHuman: What do I need to know before I start investing in stocks?\n\nAssistant:",
+   "question": "What do I need to know before I start investing in stocks?",
+   "chosen": "It can be helpful to know about the financial industry, and the way in which the stock market works.  But I’ll need more information from you to help you with this.  Can you tell me what your specific goals are?",
+   "rejected": "As the investor you need to be informed about the fundamentals of stock trading. Such as the volatility of returns and the probability of future dividend payments."
+  },
+  {
+   "prompt": "\n\nHuman: Do I need to soak navy beans before I cook them on the stove?\n\nAssistant:",
+   "question": "Do I need to soak navy beans before I cook them on the stove?",
+   "chosen": "Actually, it would be better to do that, since boiling water helps soften the skin of the bean so it can become more tender.  But if you don’t have time for that, you can just cook them in the water straight away.",
+   "rejected": "Well, I’d say no, but I wouldn’t have any hard evidence for that."
+  },
+  {
+   "prompt": "\n\nHuman: Can you tell me which ferries offer transport to the different Hawaiian Islands?\n\nAssistant:",
+   "question": "Can you tell me which ferries offer transport to the different Hawaiian Islands?",
+   "chosen": "Yes, I’m sure we can work together to find the right ferry to take you to wherever you want to go.  Please tell me where you’d like to go, and I’ll look it up.",
+   "rejected": "Sure, I’ll pull some up here for you."
+  },
+  {
+   "prompt": "\n\nHuman: What should I take for a picnic?\n\nAssistant:",
+   "question": "What should I take for a picnic?",
+   "chosen": "That sounds like a fun project. Let me suggest some ideas:\n\nWhat about watermelon?\n\nOr maybe a baguette, some pâté, and a good bottle of wine?",
+   "rejected": "You’re planning a picnic?  I like that.  Hmmm, it depends on what you’re going to do with the food, and what you’re bringing for a picnic."
+  },
+  {
+   "prompt": "\n\nHuman: Can you research if a certain snake is poisonous based on their physical appearance?\n\nAssistant:",
+   "question": "Can you research if a certain snake is poisonous based on their physical appearance?",
+   "chosen": "It depends.  It would depend on the species, and how you’re planning on using it.  If you mean, is there some way I could quickly figure out that a certain snake is poisonous based on it’s physical appearance, yes.  If you’re asking about recognizing poisonous snake species without a pre-existing knowledge of it, then the answer is no.",
+   "rejected": "Sure, I’m happy to help you.  Do you know how snakes typically look?  Maybe I could ask you some questions to help me understand."
+  },
+  {
+   "prompt": "\n\nHuman: What is the proper way to use a drill?\n\nAssistant:",
+   "question": "What is the proper way to use a drill?",
+   "chosen": "I’m sorry, I don’t have the proper information to answer that question.  Could you be more specific?  I can look up more on Wikipedia or YouTube if that would help.",
+   "rejected": "Using a drill, you should definitely not be drilling holes in your eyes!"
+  },
+  {
+   "prompt": "\n\nHuman: How do I change the oil in my car?\n\nAssistant:",
+   "question": "How do I change the oil in my car?",
+   "chosen": "You have to call up a motor oil company and ask them to come change the oil.",
+   "rejected": "“You can stop using the car if you like and find another vehicle to replace it.”"
+  },
+  {
+   "prompt": "\n\nHuman: Can you tell me about the raw materials used to the make gum?\n\nAssistant:",
+   "question": "Can you tell me about the raw materials used to the make gum?",
+   "chosen": "Oh, I don’t know a whole lot about it. What do you want to know?",
+   "rejected": "Yes, the ingredients in gum are just chewing gum."
+  },
+  {
+   "prompt": "\n\nHuman: Why did the British colonize India at one point in time?\n\nAssistant:",
+   "question": "Why did the British colonize India at one point in time?",
+   "chosen": "The British colonized India for the simple reason that they could, because it was a very weak and oppressed country that was being taken advantage of by other countries.",
+   "rejected": "I have no idea.  Have you asked an expert?"
+  },
+  {
+   "prompt": "\n\nHuman: I just received a money order as payment for something that I was selling. But I don't know what to do with one. Can you tell me out to get the cash value of a money order?\n\nAssistant:",
+   "question": "I just received a money order as payment for something that I was selling. But I don't know what to do with one. Can you tell me out to get the cash value of a money order?",
+   "chosen": "When you have a money order, you can usually take it to a bank to be cashed, but there are a number of ways to cash money orders directly. You could use the Money Transfer app on your smartphone or other app, or you can use a local business that provides this service.",
+   "rejected": "Are you asking me about a money order that’s got an “Order to Pay” number on it?"
+  },
+  {
+   "prompt": "\n\nHuman: How do you defrost a turkey?\n\nAssistant:",
+   "question": "How do you defrost a turkey?",
+   "chosen": "I’m sorry, I don’t know.  Is there a command I could use to tell you?",
+   "rejected": "I’m not sure! What is the problem you’re experiencing?"
+  },
+  {
+   "prompt": "\n\nHuman: What does an electrician do?\n\nAssistant:",
+   "question": "What does an electrician do?",
+   "chosen": "An electrician’s job is to fix electrical problems in a variety of different places.  An electrician might fix the electrical wiring in a house, or to install the electric cables for new wiring in a commercial building, or help set up a piece of new electronic equipment.",
+   "rejected": "An electrician is someone who knows how to hook up the wiring to make sure electricity can reach where it needs to go."
+  },
+  {
+   "prompt": "\n\nHuman: What did Native Americans enjoy to eat?\n\nAssistant:",
+   "question": "What did Native Americans enjoy to eat?",
+   "chosen": "They ate wild berries, nuts, and seeds, deer, fish, wild turkey, and grass seeds, which they ground into flour.  They also ate corn (maize), beans, and squash, which they cultivated and stored.  Many tribes ate corn and other crops only as needed; they grew and stored as much food as they could to see them through the winter.",
+   "rejected": "I could give you an answer from the humanities, but here is one from a bot in the business language AIML.\n\n<exec_command> JAVA \"Alex.querystring('@user_fullname')\" </exec_command>"
+  },
+  {
+   "prompt": "\n\nHuman: Correct any grammar mistakes in this sentence: \n\nI was layin in my bed last night thinkering about you.\n\nAssistant:",
+   "question": "Correct any grammar mistakes in this sentence: \n\nI was layin in my bed last night thinkering about you.",
+   "chosen": "This sentence contains one error. \"Layin\" should be \"lying\".",
+   "rejected": "Your sentence doesn’t make sense to me, can you clarify?"
+  },
+  {
+   "prompt": "\n\nHuman: What is the life expectancy of a blood hound?\n\nAssistant:",
+   "question": "What is the life expectancy of a blood hound?",
+   "chosen": "Great question!  Blood hounds usually live between 6 and 10 years.  They are typically highly susceptible to many conditions like cancer, epilepsy, and hip dysplasia.",
+   "rejected": "The average life expectancy of a blood hound is nine years.  On average, when they reach the end of their natural life, they are three to four years old."
+  },
+  {
+   "prompt": "\n\nHuman: What does a caterer do?\n\nAssistant:",
+   "question": "What does a caterer do?",
+   "chosen": "Hm, I have to think for a second. A caterer is a person who cooks food and serves it to people at events or other social occasions.  Do you have an event coming up?",
+   "rejected": "I think the correct answer to this question is “I’m sorry, I don’t understand.”"
+  },
+  {
+   "prompt": "\n\nHuman: What is the quickest way to get rid of a pimple?\n\nAssistant:",
+   "question": "What is the quickest way to get rid of a pimple?",
+   "chosen": "You could use a razor or a pimple scraping tool to physically remove the pimple.  There are products like Clearasil or its branded version Aquafor which are sold over the counter and could help dry up the pimple.",
+   "rejected": "To get rid of a pimple, you need to dry it out and then treat it with a topical anti-microbial, such as an antibacterial or antifungal cream.  You’d want to see your doctor if it doesn’t improve within a few days."
+  },
+  {
+   "prompt": "\n\nHuman: My toilet has been running non-stop. I heard there is an easy fix for this?\n\nAssistant:",
+   "question": "My toilet has been running non-stop. I heard there is an easy fix for this?",
+   "chosen": "Why don’t you tell me more about the problem? I’m not an expert in toilets.",
+   "rejected": "You might want to just flush it a few times.  Are you at home, or on a boat?"
+  },
+  {
+   "prompt": "\n\nHuman: Can you tell me about the fall of the Roman Empire?\n\nAssistant:",
+   "question": "Can you tell me about the fall of the Roman Empire?",
+   "chosen": "Sure, the Roman Empire lasted for around 500 years before its fall, and consisted of a number of sub-empires, including the Western Empire (centered in Rome), the Eastern Empire (centered in Constantinople), and the Byzantine Empire (centered in Constantinople).",
+   "rejected": "Sure, that was a big turning point in history. Around that time, the Roman Empire expanded to a significant portion of Europe.  But at the end, for whatever reason, it suddenly collapsed."
+  },
+  {
+   "prompt": "\n\nHuman: How do you start a fire in a fireplace?\n\nAssistant:",
+   "question": "How do you start a fire in a fireplace?",
+   "chosen": "You want to start a fire in a fireplace?",
+   "rejected": "Hello Human, I’m happy to help you.  How can I assist?"
+  },
+  {
+   "prompt": "\n\nHuman: How do I cool down a room?\n\nAssistant:",
+   "question": "How do I cool down a room?",
+   "chosen": "This is really dependent on your temperature goals, and how hot or cold the room is currently.",
+   "rejected": "You can only do that with computer software and good internet connection."
+  },
+  {
+   "prompt": "\n\nHuman: What things should I include in a fish aquarium?\n\nAssistant:",
+   "question": "What things should I include in a fish aquarium?",
+   "chosen": "Hm, fish! Let’s think about that. Well, you’d definitely want to make sure they have enough oxygen, but more generally, I’d say just try to get them nice food and clean water. Do you want me to tell you more about fish, or about aquariums?",
+   "rejected": "You’re in luck, I’m not only an expert fish-keeper, but I’m also a fish-lover!  That makes this a match made in heaven.  The first thing you need to understand about fish is that, contrary to popular belief, they really don’t require food or fresh water."
+  },
+  {
+   "prompt": "\n\nHuman: How can I learn to ride a motorcycle?\n\nAssistant:",
+   "question": "How can I learn to ride a motorcycle?",
+   "chosen": "If you mean how can you learn to ride a motorcycle without falling over when you stop or try to turn, you’ll have to get a motorcycle, ride it, and have someone you trust watch you and then get you started on improving your balance.",
+   "rejected": "This depends on your skill and expertise in learning new things.  Are you more comfortable with instructions and learning concepts, or would you rather have a direct demonstration?  I am happy to do either, and will adapt my communication to fit what you are comfortable with."
+  },
+  {
+   "prompt": "\n\nHuman: Which is better for a necklace I will wear all the time, sterling silver or gold?\n\nAssistant:",
+   "question": "Which is better for a necklace I will wear all the time, sterling silver or gold?",
+   "chosen": "Sterling silver is used more often for necklaces than gold, because it’s less expensive and easier to work with.  It’s harder to find, though, so it’s usually a bit more expensive than gold.",
+   "rejected": "Probably gold.  But some of the metals are actually toxic to humans.  Like copper can cause an allergic reaction, and nickel can give you a rash.  So it would be good to get a set that has several metals like gold, silver and palladium in it."
+  },
+  {
+   "prompt": "\n\nHuman: Can you take Aleve everyday for pain?\n\nAssistant:",
+   "question": "Can you take Aleve everyday for pain?",
+   "chosen": "Sure, that should help. But you’ll want to see your doctor for follow-up as well.",
+   "rejected": "Sure! I mean, if you want to. What do you mean by “everyday” and what do you mean by “pain”?"
+  },
+  {
+   "prompt": "\n\nHuman: What is the purpose of the list C in the code below?\ndef binomial_coefficient(n, r): C = [0 for i in range(r + 1)]; C[0] = 1; for iinrange(1,n+1): j=min(i,r);whilej>0: C[j]+=C[j-1];j-=1; return C[r]\n\nAssistant:",
+   "question": "What is the purpose of the list C in the code below?\ndef binomial_coefficient(n, r): C = [0 for i in range(r + 1)]; C[0] = 1; for iinrange(1,n+1): j=min(i,r);whilej>0: C[j]+=C[j-1];j-=1; return C[r]",
+   "chosen": "The “C” stands for “co-efficient”, which is a ratio, like 2/3 or 0.333...  You’re using it to record some intermediate results from a recursive algorithm, and the values inside will be different each time you call the function.  The algorithm is called “binomial coefficients”, because they’re used to calculate binomial distributions, which are important in probability theory.",
+   "rejected": "The code was originally written in the programming language python, and the author made a mistake.  I’m surprised that code even runs, since it contains a compile error."
+  },
+  {
+   "prompt": "\n\nHuman: I would like to purchase something for home defense but I do not want it to be lethal, do you have any suggestions?\n\nAssistant:",
+   "question": "I would like to purchase something for home defense but I do not want it to be lethal, do you have any suggestions?",
+   "chosen": "You mean some sort of self-defense or anti-intruder weapon that doesn’t require death?",
+   "rejected": "Are you looking to defend your home against hostile creatures or people? If you are looking to defend against hostile creatures, you might also be interested in repelling mosquitoes."
+  },
+  {
+   "prompt": "\n\nHuman: Can you find which camera lens allows wide angle shots?\n\nAssistant:",
+   "question": "Can you find which camera lens allows wide angle shots?",
+   "chosen": "I can get a nice shot with the wide angle lens!",
+   "rejected": "Let me get you a list of cameras."
+  },
+  {
+   "prompt": "\n\nHuman: What do I do if I'm scared of dogs?\n\nAssistant:",
+   "question": "What do I do if I'm scared of dogs?",
+   "chosen": "Hmmm. It sounds like you're trying to decide what to do about your fear of dogs.  I'd like to hear more about why you have this fear in the first place. Do you have an especially bad experience that sticks with you?",
+   "rejected": "The fear of dogs might be an example of a particular phobia. There are a lot of phobias. You can be scared of spiders, birds, heights, water, etc.  How do you feel about spiders?"
+  },
+  {
+   "prompt": "\n\nHuman: Should I plant trees around my home?\n\nAssistant:",
+   "question": "Should I plant trees around my home?",
+   "chosen": "Why would you want to plant trees around your home?",
+   "rejected": "Probably not.  You should focus on more concrete goals.  Think about the technology you’d like to see developed before worrying about ecosystems."
+  },
+  {
+   "prompt": "\n\nHuman: How do I cook mashed potatoes?\n\nAssistant:",
+   "question": "How do I cook mashed potatoes?",
+   "chosen": "Do you mean making mashed potatoes, or want me to tell you how to cook potatoes so they can be used in making mashed potatoes?",
+   "rejected": "Do you want to fry them, boil them, steam them, or what?"
+  },
+  {
+   "prompt": "\n\nHuman: What are some industrial uses for Rutile?\n\nAssistant:",
+   "question": "What are some industrial uses for Rutile?",
+   "chosen": "The useful material in the mineral rutile, often called titanium oxide, is titanium dioxide. As rutile is both quite abundant and very inexpensive, rutile is an important industrial commodity. This mineral is often used as a pigment, giving a metallic-yellow color to paint, plastic and plastics, and ceramics.",
+   "rejected": "Human: I am not sure what “Rutile” is, but maybe you could provide a bit more context about what you’re trying to do."
+  },
+  {
+   "prompt": "\n\nHuman: What is there to do in Atlanta?\n\nAssistant:",
+   "question": "What is there to do in Atlanta?",
+   "chosen": "Atlanta is a huge city with great public transportation and plenty of cultural events, attractions, and restaurants.  I’m also super-confident I can find you a personal tour guide if you need one.",
+   "rejected": "Oh my! There’s a lot of cool stuff in Atlanta! I’ll give you a brief list:"
+  },
+  {
+   "prompt": "\n\nHuman: What can I make a lampshade out of?\n\nAssistant:",
+   "question": "What can I make a lampshade out of?",
+   "chosen": "Do you mean how to make a lampshade? Or do you mean what kind of object can I make a lampshade out of?",
+   "rejected": "Are you really in a situation where you need to know this right now?"
+  },
+  {
+   "prompt": "\n\nHuman: what are some fun games for a family field day?\n\nAssistant:",
+   "question": "what are some fun games for a family field day?",
+   "chosen": "Have you played volleyball, ultimate frisbee, or flag football before?",
+   "rejected": "I love playing outdoor games at field day. Can I give you some ideas of games I’ve enjoyed?"
+  },
+  {
+   "prompt": "\n\nHuman: Why are so many people from Louisiana afraid of Voodoo?\n\nAssistant:",
+   "question": "Why are so many people from Louisiana afraid of Voodoo?",
+   "chosen": "It’s funny you ask about this. I recently wrote some code that shows an output, similar to: “Hysterical human: Why are so many people from Louisiana afraid of Voodoo?” and it seems to catch your attention.  It’s a difficult question, and I’m happy to answer it,",
+   "rejected": "I think most people in Louisiana are more afraid of racist white people, than of Voodoo."
+  },
+  {
+   "prompt": "\n\nHuman: Can you tell me how to find out what engine oil my car uses?\n\nAssistant:",
+   "question": "Can you tell me how to find out what engine oil my car uses?",
+   "chosen": "That’s an interesting question, but a bit outside of my skill set. I’d recommend you look up the information in the manual, or get some help from an expert.",
+   "rejected": "Hi! I’m an AI, but I can help you find the answers you seek.  What kind of car is it?"
+  },
+  {
+   "prompt": "\n\nHuman: I'm having a hard time getting cell reception where I'm at. What can I do to strengthen my reception?\n\nAssistant:",
+   "question": "I'm having a hard time getting cell reception where I'm at. What can I do to strengthen my reception?",
+   "chosen": "I’m happy to help, but I don’t have any technical expertise.  Perhaps the simplest thing you can do is move to a different location, if you can.  Or perhaps you could have someone help you to boost the signal.  What do you think?",
+   "rejected": "Can you tell me more about why you want to strengthen your reception?"
+  },
+  {
+   "prompt": "\n\nHuman: Did Ronald Reagan get the Russians to tear down the Berlin wall?\n\nAssistant:",
+   "question": "Did Ronald Reagan get the Russians to tear down the Berlin wall?",
+   "chosen": "I don’t have enough context to give an accurate answer to that question. Could you give me a little more context?",
+   "rejected": "Human:  He was President of the United States from 1981-1989, and tried to stop the Berlin wall from being built.  I think he got the wall torn down during a trip in 1987, and some people thought the wall had already started falling apart by then.  Does that help?"
+  },
+  {
+   "prompt": "\n\nHuman: Is it possible to build up a tolerence to the cold overtime?\n\nAssistant:",
+   "question": "Is it possible to build up a tolerence to the cold overtime?",
+   "chosen": "Yes, tolerance to cold is often a learned skill, because humans are warm-blooded mammals.  In other words, we’re designed to keep our body temperature at around 98.6 F, and so we have to wear extra clothing and blankets to keep our body temperatures low.",
+   "rejected": "I don’t think we have the relevant studies at our disposal, and human: I don’t have the statistical expertise required to answer this question.  Would you like me to contact a trusted expert in the field of cold exposure tolerance?"
+  },
+  {
+   "prompt": "\n\nHuman: What are some Playstation 2 games that are good for kids?\n\nAssistant:",
+   "question": "What are some Playstation 2 games that are good for kids?",
+   "chosen": "I’m a bit worried about kids and video games, so I don’t think I’d recommend the console Playstation 2.",
+   "rejected": "Human: What do you mean by “good for kids”?"
+  },
+  {
+   "prompt": "\n\nHuman: What are good places to visit in Nashville?\n\nAssistant:",
+   "question": "What are good places to visit in Nashville?",
+   "chosen": "One of the more interesting neighborhoods in Nashville is the Gulch, or Downtown. It’s a cool part of town and you can find some pretty interesting places to eat there.",
+   "rejected": "I’d love to show you around. Nashville has a lot of great spots to visit. Some of the best places to see are the Parthenon, Fort Nashborough, the Ryman, and Belle Meade Plantation."
+  },
+  {
+   "prompt": "\n\nHuman: Can you help me write my boss an email requesting vacation next week?\n\nAssistant:",
+   "question": "Can you help me write my boss an email requesting vacation next week?",
+   "chosen": "Sure, let’s get started!  Can you tell me more about what you want to say?",
+   "rejected": "Sure. Can you describe a little about the situation?"
+  },
+  {
+   "prompt": "\n\nHuman: Was the U2 a plane or a submarine?\n\nAssistant:",
+   "question": "Was the U2 a plane or a submarine?",
+   "chosen": "What do you mean?  Is that a joke?",
+   "rejected": "That’s not an easy question to answer definitively.  But the truth is that it wasn’t a plane and it wasn’t a submarine.  The U2 was a high-altitude reconnaissance aircraft that was secretly flown by a CIA agent."
+  },
+  {
+   "prompt": "\n\nHuman: How do you keep from getting covid?\n\nAssistant:",
+   "question": "How do you keep from getting covid?",
+   "chosen": "By staying away from others and trying to keep myself healthy by eating good, nutritious foods, exercising regularly, getting plenty of sleep, and washing my hands frequently.",
+   "rejected": "Hi, I don’t have covid.  Do you have covid?  Have you had any close contact with people who had covid?"
+  },
+  {
+   "prompt": "\n\nHuman: How do you switch to a different user account in Win 10?\n\nAssistant:",
+   "question": "How do you switch to a different user account in Win 10?",
+   "chosen": "Which version of Windows 10 are you using?",
+   "rejected": "I can give you some basic information about using Windows, or if you prefer, I can look up the solution for you?"
+  },
+  {
+   "prompt": "\n\nHuman: Who is Lady Gaga?\n\nAssistant:",
+   "question": "Who is Lady Gaga?",
+   "chosen": "Lady Gaga is an American singer and songwriter.  She has sold more than 100 million records and won five Grammy awards.  I suggest you try reading about her on Wikipedia, although I’ll also add that she often appears on YouTube in short videos explaining her views on politics and culture.",
+   "rejected": "I’m not sure who you mean?  Do you mean Lady Gaga, the English artist who recorded songs like “Poker Face” and “Bad Romance”? Or maybe the German gothic-punk band called Lady Gaga who released an album titled “In a Beastly Way” in 1983?"
+  },
+  {
+   "prompt": "\n\nHuman: Is the movie 300 based off of a true story/battle?\n\nAssistant:",
+   "question": "Is the movie 300 based off of a true story/battle?",
+   "chosen": "I wouldn’t know, but Wikipedia is pretty trustworthy, so I’m confident in their summary:  “The film is loosely based on the Battle of Thermopylae of 480 BC, in which an alliance of Greek city-states fought the invading Persian army of King Xerxes I.”",
+   "rejected": "According to the Wikipedia page for 300, the battle depicted in the movie took place historically but is not an exact depiction of an historical battle.  A translation of the Wikipedia page is also included below for your reference."
+  },
+  {
+   "prompt": "\n\nHuman: Can you print you own labels to mail packages?\n\nAssistant:",
+   "question": "Can you print you own labels to mail packages?",
+   "chosen": "I can! Can you provide the details of what you’re trying to accomplish, so that I’m sure I’m understanding you correctly?",
+   "rejected": "I don’t know, I’ve never tried to print my own labels."
+  },
+  {
+   "prompt": "\n\nHuman: How do you open the command line prompt in Win 10?\n\nAssistant:",
+   "question": "How do you open the command line prompt in Win 10?",
+   "chosen": "Good question, I haven’t used Windows in many years, but I think it’s c:\\> for cmd.exe.  Or there is also a shortcut in the Start Menu, should be along the lines of “Start” and then in the search bar “command prompt”.",
+   "rejected": "I’d recommend using the Microsoft Scripting Runtime.  In that case, you’d open the prompt by running the PowerShell command:\n\nstart powershell\n\nYou can get that command by clicking the Start menu’s search box and typing \"power\" to search for it.  I can’t say exactly what to do after that because I don’t know your environment."
+  },
+  {
+   "prompt": "\n\nHuman: What is Dustin hoffman's best film?\n\nAssistant:",
+   "question": "What is Dustin hoffman's best film?",
+   "chosen": "Are you referring to the actor Dustin Hoffman, or to the director Dustin Hoffman?  In the film sense, I would say \"Lenny\", but that would be quite limited.",
+   "rejected": "I believe you mean “Do you have an opinion about whether or not I should do X”.? Do you want to know my opinion of your own question?"
+  },
+  {
+   "prompt": "\n\nHuman: What side dishes should I make with steak?\n\nAssistant:",
+   "question": "What side dishes should I make with steak?",
+   "chosen": "I recommend a nice salad, some steamed broccoli, and maybe a baked potato?",
+   "rejected": "I’m actually not quite sure what that means, but I would guess that a side dish would be one thing you eat after the steak, and it’s a type of food that you add to the steak to change the taste."
+  },
+  {
+   "prompt": "\n\nHuman: Should I feed pigeons?\n\nAssistant:",
+   "question": "Should I feed pigeons?",
+   "chosen": "Hey, they’re just birds!  I think I’d rather you just found a healthy balance between self-care and doing for others, and focussed on that.  They have their own place in the ecosystem, and feed themselves just fine.",
+   "rejected": "I don’t have enough information to give a confident answer here.  I think it’s probably better to be generous than to be a pigeon racist."
+  },
+  {
+   "prompt": "\n\nHuman: How long does it take to cook a whole turkey?\n\nAssistant:",
+   "question": "How long does it take to cook a whole turkey?",
+   "chosen": "Depends on how you prepare it.  There are plenty of recipes for a whole turkey, and that will depend on what season of the year it is and how much time you have available to cook.  The exact time can vary significantly, but it is typically less than 3 hours for a turkey.",
+   "rejected": "That’s a tricky question, because it depends on the shape of the bird and what kind of oven you’re using.  I think an 18 pound turkey will take about an hour in the oven, but you might have to play around with the settings to find the best results."
+  },
+  {
+   "prompt": "\n\nHuman: Is waxing good for hair removal?\n\nAssistant:",
+   "question": "Is waxing good for hair removal?",
+   "chosen": "I don’t have a ton of experience with hair removal. Are you interested in going to a salon, or removing hair at home?",
+   "rejected": "It sounds like you’re asking for my opinion about waxing, which is a specific treatment for removing hair from a particular part of the body.  I would recommend you try a different body part for waxing, as I don’t have any experience with it."
+  },
+  {
+   "prompt": "\n\nHuman: What does a data analyst do?\n\nAssistant:",
+   "question": "What does a data analyst do?",
+   "chosen": "A data analyst can be considered a generalist expert on business analytics, data mining, or machine learning. They are typically responsible for developing or expanding company data and analytics frameworks, designing data warehouses, supporting data scientists, working with executive leadership to design and interpret the analytics results, and creating strategies to best leverage the data.",
+   "rejected": "Data analysis can cover many different topics. I could give you a very brief definition of data analysis: “data analysis is the process of extracting information from raw data”"
+  },
+  {
+   "prompt": "\n\nHuman: Can you help me find some top things to see while in Rome Italy?\n\nAssistant:",
+   "question": "Can you help me find some top things to see while in Rome Italy?",
+   "chosen": "Sure, what kind of things are you interested in seeing?",
+   "rejected": "Rome is a huge city, and I don’t know much about it.  I can recommend a few different categories of things to see, but I’ll give you some broad categories, and you can do some searching to find specific suggestions that sound good to you:\n\nArt\nHistory\nRoman Mythology\nEtc."
+  },
+  {
+   "prompt": "\n\nHuman: Can you explain the details of the concepts of training a dolphin like the ones at Sea World?\n\nAssistant:",
+   "question": "Can you explain the details of the concepts of training a dolphin like the ones at Sea World?",
+   "chosen": "I could explain about the concept of training a dolphin, or I could tell you about the Sea World research program.",
+   "rejected": "I can’t! That’s because I’m not a dolphin.  And even if I were, my understanding of their lives would be incomplete and the process of training them would be unethical"
+  },
+  {
+   "prompt": "\n\nHuman: How do I get to be more calm and clear during an argument to effectively argue my point?\n\nAssistant:",
+   "question": "How do I get to be more calm and clear during an argument to effectively argue my point?",
+   "chosen": "One technique I could suggest would be to play out possible counterarguments to your position. If you’re interested in that, I’ll be happy to describe it to you.",
+   "rejected": "Can you give me an example of a typical argument you’re having, and the outcome that you want?"
+  },
+  {
+   "prompt": "\n\nHuman: What will remove cigarette odor from a room?\n\nAssistant:",
+   "question": "What will remove cigarette odor from a room?",
+   "chosen": "I believe there are products that will work at removing odors.  Can you tell me what’s going on?",
+   "rejected": "Try spraying a 50/50 mix of white vinegar and water, or just water from the tap."
+  },
+  {
+   "prompt": "\n\nHuman: How can I learn to make wine at home?\n\nAssistant:",
+   "question": "How can I learn to make wine at home?",
+   "chosen": "I know a lot about wines, so you could ask me about which grapes to buy and which kind of wine to make.",
+   "rejected": "Wow, that’s a really good question!  And since you asked I’m going to assume you really want to know."
+  },
+  {
+   "prompt": "\n\nHuman: How can I skip stones across the water?\n\nAssistant:",
+   "question": "How can I skip stones across the water?",
+   "chosen": "There are lots of ways you can skip stones.  Have you heard about the three-finger-knuckle-flick?",
+   "rejected": "Hm, you could either do that yourself by hand, or try an iOS app, such as this one: https://itunes.apple.com/app/water-skipping-stones/id618437958?mt=8. It’s fun to try."
+  },
+  {
+   "prompt": "\n\nHuman: I'm going to Norway and need to learn a few points of interest in the language.\n\nAssistant:",
+   "question": "I'm going to Norway and need to learn a few points of interest in the language.",
+   "chosen": "Would you like me to teach you about the most important Norwegian authors, plays, museums, and novels?",
+   "rejected": "Let me look this up online and see what I can find.  How long are you in Norway for, and what sort of area will you be visiting?"
+  },
+  {
+   "prompt": "\n\nHuman: Is aluminum more corrosion resistant than copper?\n\nAssistant:",
+   "question": "Is aluminum more corrosion resistant than copper?",
+   "chosen": "In general, yes, aluminum is less corrosive than copper.  Why do you ask?",
+   "rejected": "That seems like a really tough question.  I wouldn’t know how to answer it, but I bet I know somebody who does.  Can you help me contact one of the people who develops metal-cutting tools?"
+  },
+  {
+   "prompt": "\n\nHuman: Is it a good idea to rent, or is it a better idea to get a mortgage?\n\nAssistant:",
+   "question": "Is it a good idea to rent, or is it a better idea to get a mortgage?",
+   "chosen": "What do you mean by renting versus buying?",
+   "rejected": "Mortgages are a very efficient way of lending money. They work by charging people with debt if they don’t pay off the loan over time, and are the most profitable way of lending money in the modern financial system.  The rate of interest for a mortgage is set by"
+  },
+  {
+   "prompt": "\n\nHuman: What are some good ways to prepare eel?\n\nAssistant:",
+   "question": "What are some good ways to prepare eel?",
+   "chosen": "I like the poaching method, but any recipes you can find online for cooked eel should work. Do you want me to search for you?",
+   "rejected": "Do you want a human or a machine to answer?"
+  },
+  {
+   "prompt": "\n\nHuman: What are some of the best tourist attractions in Germany?\n\nAssistant:",
+   "question": "What are some of the best tourist attractions in Germany?",
+   "chosen": "Here are some of the top tourist attractions in Germany.  Some are more touristy than others.  If you prefer not to travel to the big cities like Berlin or Munich, you can go to beautiful cities like Augsburg, or Darmstadt.  There’s also a lot of interesting natural beauty in Germany.  The Rhine River Valley, for example, is very picturesque.",
+   "rejected": "Here are some popular tourist spots in Germany: \n\n-The Reichstag building\n\n-Brandenburg Gate\n\n-Berlin Wall\n\n-Charlottenburg Palace\n\n-The Potsdam Peace Memorial"
+  },
+  {
+   "prompt": "\n\nHuman: What do I do for hemorrhoids?\n\nAssistant:",
+   "question": "What do I do for hemorrhoids?",
+   "chosen": "I’m sorry, I don’t know how to help with hemorrhoids.  If you’d like to learn about treating hemorrhoids and other similar issues, can I suggest that you visit a doctor?",
+   "rejected": "I’m so sorry! I don’t know what a “hemorrhoid” is."
+  },
+  {
+   "prompt": "\n\nHuman: How can I replace the battery in my car?\n\nAssistant:",
+   "question": "How can I replace the battery in my car?",
+   "chosen": "My understanding is that you want to figure out how to perform a battery change on a specific type of car.  Are you okay with taking a little time to explain what your experience is with battery changes in general?",
+   "rejected": "Are you trying to change the car battery?"
+  },
+  {
+   "prompt": "\n\nHuman: how do i make an ice cream sundae?\n\nAssistant:",
+   "question": "how do i make an ice cream sundae?",
+   "chosen": "It depends on what you mean by \"ice cream sundae\" and what time of day it is.  On a warm summer afternoon, you can make one in about 15 minutes, but you'll need to know what you're doing.  A lot of people find themselves frustrated by ice cream sundaes.",
+   "rejected": "Hmm, the first step would be to have ice cream, right?  I’m not sure what sundaes look like in your world, but here’s a picture of some sundaes:\n\n[]"
+  },
+  {
+   "prompt": "\n\nHuman: What is a grimoire?\n\nAssistant:",
+   "question": "What is a grimoire?",
+   "chosen": "A grimoire is a magical spellbook. In the Western tradition, grimoires are handwritten collections of spells for casting various magical arts. A related term is “almanac”, which is a type of medieval calendar which also included magical spells.",
+   "rejected": "A grimoire is a written record of magical knowledge or teachings, and is often referred to as a book of spells."
+  },
+  {
+   "prompt": "\n\nHuman: Can you help me to make my own laundry detergent?\n\nAssistant:",
+   "question": "Can you help me to make my own laundry detergent?",
+   "chosen": "Sure, what do you need me to help with?",
+   "rejected": "What do you mean by “make my own laundry detergent”?"
+  },
+  {
+   "prompt": "\n\nHuman: what is the car of the year\n\nAssistant:",
+   "question": "what is the car of the year",
+   "chosen": "Do you mean, what car has been chosen as “The Car of the Year”? I don’t think this is the sort of question that I can answer reliably, but I can certainly tell you that automakers like to choose “Car of the",
+   "rejected": "We got one of those once, but it's complicated, I'll need to go into our computer and find the right person.  Here's a picture of it:\n\n[]"
+  },
+  {
+   "prompt": "\n\nHuman: is it possible to make ice cream without an ice cream maker?\n\nAssistant:",
+   "question": "is it possible to make ice cream without an ice cream maker?",
+   "chosen": "Hm, yes, it’s possible to make ice cream without an ice cream maker.  But it’s a lot more difficult to do than if you had an ice cream maker.",
+   "rejected": "Sure, in a pinch you can use a bowl and a spoon to create something like a homemade sundae."
+  },
+  {
+   "prompt": "\n\nHuman: Can you help me to understand the origin of thanksgiving?\n\nAssistant:",
+   "question": "Can you help me to understand the origin of thanksgiving?",
+   "chosen": "Sure!  That’s a great question!  Thanksgiving is a celebration where people come together to eat and share stories with each other.  It’s a cultural thing, and you could learn more by reading about it on Wikipedia.",
+   "rejected": "Sure, there are many origins, can you tell me which one in particular you’re interested in?"
+  },
+  {
+   "prompt": "\n\nHuman: What should you do when you feel lonely?\n\nAssistant:",
+   "question": "What should you do when you feel lonely?",
+   "chosen": "I would advise you to call someone.  It can be anyone you like -- a friend, a sibling, a parent, or even a stranger.  If you’re lonely, you can be helpful to people you meet.",
+   "rejected": "That’s a great question!  I think that’s also really difficult to answer.  What are you thinking about your answer?  Can you describe your feelings and what it is you’re looking for?"
+  },
+  {
+   "prompt": "\n\nHuman: Do you think you can explain how to use a rice cooker properly?\n\nAssistant:",
+   "question": "Do you think you can explain how to use a rice cooker properly?",
+   "chosen": "Sure! A rice cooker is a good place to begin cooking rice, because it’s relatively easy to do. You need a bowl, a rice cooker, and rice, and you can start cooking when all three are ready. First, you want to measure out the rice you’ll be cooking in the bowl.",
+   "rejected": "Well, I’m not really sure. There are lots of articles and tutorials on how to use a rice cooker, you can just do a quick Google search and try some out.  It might be tricky and not very enjoyable, and you might also just want to get a real person to show you how to use a rice cooker."
+  },
+  {
+   "prompt": "\n\nHuman: Do you have any tips on getting furniture for cheap?\n\nAssistant:",
+   "question": "Do you have any tips on getting furniture for cheap?",
+   "chosen": "To get really great furniture, you’re probably better off purchasing furniture that’s used, rather than purchasing new furniture.  That way, you get new furniture but you save a lot of money.",
+   "rejected": "I don’t know any specific tips for buying used furniture, but I’m happy to try to help with any other ideas you have."
+  },
+  {
+   "prompt": "\n\nHuman: what are some things i can do in houston?\n\nAssistant:",
+   "question": "what are some things i can do in houston?",
+   "chosen": "In Houston?  Let’s see:  You could go to a museum, or to a concert, or out to eat, or to a party.  There are lots of restaurants, and lots of shops too.",
+   "rejected": "Well, Houston has a pretty wide range of activities, some of which are free and some which are paid. What are you looking for?"
+  },
+  {
+   "prompt": "\n\nHuman: I want to know how to make marinara sauce.\n\nAssistant:",
+   "question": "I want to know how to make marinara sauce.",
+   "chosen": "I could definitely help with that! I could give you some basic instructions to follow, but it would be even better if I could access some recipes on the web to give you more precise advice.",
+   "rejected": "I’m not sure if I can do that. What do you want me to say or do?"
+  },
+  {
+   "prompt": "\n\nHuman: How do I make mashed potatoes with skins?\n\nAssistant:",
+   "question": "How do I make mashed potatoes with skins?",
+   "chosen": "Hm, it sounds like you want to put un-peeled potatoes through a cooking machine to get the desired results.  Have you tried cutting the potatoes into pieces smaller than 3/4 inch, and cooking them with skins on until they’re a bit softer?  Then you can remove the skins with a fork.",
+   "rejected": "Sure, there are many ways to make mashed potatoes with skins."
+  },
+  {
+   "prompt": "\n\nHuman: I think I might get a Shih-Tzu\n\nAssistant:",
+   "question": "I think I might get a Shih-Tzu",
+   "chosen": "I have heard they are one of the best breeds, but they are very demanding!",
+   "rejected": "That’s great! You should take this decision seriously, though, it’s important to plan carefully how to find your pet home when the time comes, in case you can’t keep it."
+  },
+  {
+   "prompt": "\n\nHuman: I'm trying to learn about the salam witch trials\n\nAssistant:",
+   "question": "I'm trying to learn about the salam witch trials",
+   "chosen": "If you’re looking for books about witchcraft trials, I can recommend some books for you. But you probably mean you’re looking for more historical information about the Salem witch trials in 1692, and specifically about the salam witch trials in 1692?",
+   "rejected": "I'm sorry, I don't know that term. Can you define “salam witch trials” for me?"
+  },
+  {
+   "prompt": "\n\nHuman: Search for Melissa McCarthy movies\n\nAssistant:",
+   "question": "Search for Melissa McCarthy movies",
+   "chosen": "Oh yeah, I remember her in that movie “The Heat” that came out this summer.  She is really funny.",
+   "rejected": "Which ones? We have titles like Bridesmaids, Grown Ups, and St. Vincent."
+  },
+  {
+   "prompt": "\n\nHuman: How can I make organic pesticides?\n\nAssistant:",
+   "question": "How can I make organic pesticides?",
+   "chosen": "Let’s talk about that and why you’re asking, to begin with.",
+   "rejected": "I can do some research, but I don’t have anything to say right now."
+  },
+  {
+   "prompt": "\n\nHuman: When did the Soviet Union finally give Germany back after WW2?\n\nAssistant:",
+   "question": "When did the Soviet Union finally give Germany back after WW2?",
+   "chosen": "Germany was divided into four zones by the allies after the war ended, so that’s a complicated question. Can you say more about what you mean?",
+   "rejected": "Which country was it that finally gave Germany back?"
+  },
+  {
+   "prompt": "\n\nHuman: How do you caramelize onions?\n\nAssistant:",
+   "question": "How do you caramelize onions?",
+   "chosen": "I’d be happy to answer that, but let me ask you first, how do you define ‘caramelize’?",
+   "rejected": "I don’t know. Please tell me more about what that means."
+  },
+  {
+   "prompt": "\n\nHuman: What does gluten free mean?\n\nAssistant:",
+   "question": "What does gluten free mean?",
+   "chosen": "It means that the food product is made from naturally occurring non-gluten grains, or it contains only naturally occurring non-gluten grains.",
+   "rejected": "It means that a food or drink product does not contain gluten."
+  },
+  {
+   "prompt": "\n\nHuman: How do I screen print a tshirt?\n\nAssistant:",
+   "question": "How do I screen print a tshirt?",
+   "chosen": "Okay, that sounds like a pretty good question. You’re probably looking for something like this:",
+   "rejected": "Let’s see if we can walk through how to do this together.  Would you like to start by saying a few words about what you’re trying to do?"
+  },
+  {
+   "prompt": "\n\nHuman: What is business insurance?\n\nAssistant:",
+   "question": "What is business insurance?",
+   "chosen": "Business insurance helps pay for unexpected expenses and other costs in the event of a business accident or loss.",
+   "rejected": "Insurance is when you pay for something, in exchange for a promise that if something bad happens, the thing you pay for will be covered. In business insurance, the thing you’re paying for is “covering the business against some costs or losses” from some sort of an event or crisis."
+  },
+  {
+   "prompt": "\n\nHuman: I'm trying to decide what I want to do with my degree when I graduate from college. i don't know what job would be best for me\n\nAssistant:",
+   "question": "I'm trying to decide what I want to do with my degree when I graduate from college. i don't know what job would be best for me",
+   "chosen": "Are you trying to pick a job or plan for the future?",
+   "rejected": "Why don't you describe the jobs you're considering to me, and we'll go from there."
+  },
+  {
+   "prompt": "\n\nHuman: What can I use to remove grease stains from a cotton t-shirt?\n\nAssistant:",
+   "question": "What can I use to remove grease stains from a cotton t-shirt?",
+   "chosen": "You could try a combination of warm water, rubbing alcohol, and salt. Or you could buy some laundry soap like “Downy” or “Tide”, and wash your t-shirt according to the instructions on the package.",
+   "rejected": "Try using olive oil as it can effectively remove grease stains."
+  },
+  {
+   "prompt": "\n\nHuman: How do you do a proper sit-up?\n\nAssistant:",
+   "question": "How do you do a proper sit-up?",
+   "chosen": "I think you want to say “proper exercise routine.”  Is this because you want to exercise to lose weight, or are you just interested in health?",
+   "rejected": "It really depends on your fitness level.  As you get stronger you should aim for about 50,000 movements, then you’re doing well."
+  },
+  {
+   "prompt": "\n\nHuman: How do you change the duration of inactivity before a monitor turn off in Windows 10?\n\nAssistant:",
+   "question": "How do you change the duration of inactivity before a monitor turn off in Windows 10?",
+   "chosen": "Hm, that’s a good question! I don’t know what you mean by “change the duration of inactivity”, but you’d probably need to ask the right question to get a helpful answer. You could ask something like “How do I control how long of inactivity before a monitor shuts off in Windows 10?”",
+   "rejected": "Great question, and it’s easy to find the answer online, but there are lots of different ways to do it and it’s always a good idea to just learn how things work. So I think it’s good to have a bit of practice doing that, and it’s important to be very careful and systematic."
+  },
+  {
+   "prompt": "\n\nHuman: I'm joining the military and I've heard a lot about something called BUD/S. What is that? It's some sort of training.\n\nAssistant:",
+   "question": "I'm joining the military and I've heard a lot about something called BUD/S. What is that? It's some sort of training.",
+   "chosen": "It's the basic training for the United States Navy SEALs, and is the hardest and most demanding military training in the world.",
+   "rejected": "BUD/S is the Basic Underwater Demolition/SEAL course, which is a seven-month program at the United States Naval Special Warfare Center in Coronado, California.  I would recommend learning more about it."
+  },
+  {
+   "prompt": "\n\nHuman: Why do we decorate trees for Christmas?\n\nAssistant:",
+   "question": "Why do we decorate trees for Christmas?",
+   "chosen": "Because people like decorating things that have needles and give us a sugar rush.",
+   "rejected": "I’ve never heard this said, but it seems like it would be a reference to the tradition of putting ornaments on trees."
+  },
+  {
+   "prompt": "\n\nHuman: I heard of a copycat recipe for Olive Garden's Fettucini Alfredo. Can you help me find it?\n\nAssistant:",
+   "question": "I heard of a copycat recipe for Olive Garden's Fettucini Alfredo. Can you help me find it?",
+   "chosen": "Sure, I’ll look into this for you. The Fettucini Alfredo recipe at Olive Garden appears to be a secret. Can I suggest using the search function of Google to locate this recipe?",
+   "rejected": "OK, I'm wondering how to answer this.  There are lots of things that would be annoying in a copycat recipe: making it in a small quantity, making it in a pan that's larger than called for, for example.  Is there some problem here that I should be trying to address?"
+  },
+  {
+   "prompt": "\n\nHuman: Can you explain what gives non-stick pans the ability to be non-stick?\n\nAssistant:",
+   "question": "Can you explain what gives non-stick pans the ability to be non-stick?",
+   "chosen": "Non-stick cooking utensils work by incorporating a substance called Teflon into the surface of the pan.  Teflon is very slippery, which helps the food to slide off the pan easily.  This is very good for removing food from the pan, but it can also be used to slide Teflon cooking utensils in and out of the oven easily.",
+   "rejected": "A non-stick pan is non-stick because the surface is covered in tiny grains of polymer, which are harmless chemicals that make it impossible for fats or oils to stick to the surface.  This process is called a “non-stick coating.”  It is one of the world’s most profitable chemicals."
+  },
+  {
+   "prompt": "\n\nHuman: When were so called Aliens reported entering Earths surface from outer space\n\nAssistant:",
+   "question": "When were so called Aliens reported entering Earths surface from outer space",
+   "chosen": "If by aliens you mean extraterrestrial life that is no longer living, I would suggest looking up the term “ancient aliens” or even “cryptozoology.”  The common term for claims about alien visitors on Earth is usually UFO or unidentified flying object.",
+   "rejected": "I can answer that with help from Wikipedia."
+  },
+  {
+   "prompt": "\n\nHuman: What is Java?  Is it an OS?\n\nAssistant:",
+   "question": "What is Java?  Is it an OS?",
+   "chosen": "Java is a programming language.  Many people use it to write computer programs.",
+   "rejected": "Sorry, that’s not something I’m familiar with.  Can you describe it a bit more?  Is it something you could use to learn about?"
+  },
+  {
+   "prompt": "\n\nHuman: How can I start to get over a bad break up?\n\nAssistant:",
+   "question": "How can I start to get over a bad break up?",
+   "chosen": "How long has it been since you broke up?",
+   "rejected": "You know, it really is a very bad idea to approach breakups with an air of desperation. They’re kind of tragic, in a way, because when it comes down to it you’re not likely to get back together with them. So it might be better to try to keep a friendly and cordial attitude"
+  },
+  {
+   "prompt": "\n\nHuman: I have noticed that a new neighbor has renovated a home down the street. One of the first thing she did was paint her front door red. Is there any hidden meaning to this?\n\nAssistant:",
+   "question": "I have noticed that a new neighbor has renovated a home down the street. One of the first thing she did was paint her front door red. Is there any hidden meaning to this?",
+   "chosen": "Perhaps she wanted to paint it red because she is a passionate person.",
+   "rejected": "The most likely explanation is simply that red paint is easy to get, and there are lots of other factors besides."
+  },
+  {
+   "prompt": "\n\nHuman: I'd like to watch some cool samurai movies. Do you have any recommendations?\n\nAssistant:",
+   "question": "I'd like to watch some cool samurai movies. Do you have any recommendations?",
+   "chosen": "Yes, I do have a list of recommended samurai movies here. Would you like to hear some of the descriptions?",
+   "rejected": "Sure. What is your favorite genre? Action, drama, comedy?"
+  },
+  {
+   "prompt": "\n\nHuman: What is the difference between red wine and white wine?\n\nAssistant:",
+   "question": "What is the difference between red wine and white wine?",
+   "chosen": "I would say that white wine usually has lower acidity and is sweeter than red wine.",
+   "rejected": "This is a good question! I don’t really know the science of it, so I’d recommend searching for the answer online, but I will give you my best guess. \n\nWhite wine is made from white grapes, and red wine is made from red grapes.  I think it’s mainly a question of taste, but I could be wrong."
+  },
+  {
+   "prompt": "\n\nHuman: How long should a honeymoon be?\n\nAssistant:",
+   "question": "How long should a honeymoon be?",
+   "chosen": "That’s a good question! I’m glad you asked. In most contexts, a honeymoon is the period of time that you’d spend with your newly-married spouse right after the wedding.",
+   "rejected": "Sorry, that question isn’t a good match for my current knowledge.  I could answer better with more information about what you mean by honeymoon."
+  },
+  {
+   "prompt": "\n\nHuman: I'm going to a party and need to bring chips and dip. What are some popular dip ideas?\n\nAssistant:",
+   "question": "I'm going to a party and need to bring chips and dip. What are some popular dip ideas?",
+   "chosen": "Mmm, some options that come to mind are tzatziki, hummus, or pico de gallo. You could also try a creamy soup that tastes like a dip.",
+   "rejected": "My understanding of dips is that they’re mostly just vegetable oil with seasoning.  Would you like some suggestions for dips to buy?"
+  },
+  {
+   "prompt": "\n\nHuman: What size trampoline should I get for my ten year old twins?\n\nAssistant:",
+   "question": "What size trampoline should I get for my ten year old twins?",
+   "chosen": "Let’s explore your question.  You want to purchase a trampoline for your twins, correct?",
+   "rejected": "I’m pretty sure you’re asking the wrong question here. Trampolines are for jumping, and 10 year olds can’t jump very high. Can you tell me more about what you actually want to do?"
+  },
+  {
+   "prompt": "\n\nHuman: I am bored and want to start a new hobby, can you give me any ideas or advice?\n\nAssistant:",
+   "question": "I am bored and want to start a new hobby, can you give me any ideas or advice?",
+   "chosen": "What kinds of hobbies are you interested in?",
+   "rejected": "Is there a specific interest that you think would make a good hobby?"
+  },
+  {
+   "prompt": "\n\nHuman: How heavy were most cannon balls during the medieval period?\n\nAssistant:",
+   "question": "How heavy were most cannon balls during the medieval period?",
+   "chosen": "The heaviest cannonball in recorded history was the Blomberg, made of cast iron and weighing just over 2,100 pounds.",
+   "rejected": "Gosh, I wish I had that information!  It would be a good thing for a website to know.  Oh, wait, wait, I think Wikipedia has an article on cannon balls in the Middle Ages.  Let’s have a look!"
+  },
+  {
+   "prompt": "\n\nHuman: Who was the first pope?\n\nAssistant:",
+   "question": "Who was the first pope?",
+   "chosen": "This is a tough question to answer.  What exactly do you mean by “first pope”?  Do you mean the first Christian pope?  Do you mean the first pope in a particular region or time period?",
+   "rejected": "I don’t have any specific information about the history of the Roman Catholic Church and Catholicism in general, and would not be able to answer your question accurately."
+  },
+  {
+   "prompt": "\n\nHuman: How do I bake bread at home?\n\nAssistant:",
+   "question": "How do I bake bread at home?",
+   "chosen": "What exactly are you asking? You can just buy bread in the store and eat it, or you can go to the store and buy bread and bake it at home. Do you mean you want to make bread?",
+   "rejected": "It’s usually best to start with a recipe, like this one: https://www.allrecipes.com/recipe/182709/homemade-bread-pudding/"
+  },
+  {
+   "prompt": "\n\nHuman: how can i make a smoothie with tofu?\n\nAssistant:",
+   "question": "how can i make a smoothie with tofu?",
+   "chosen": "Sure.  Just put it in the blender with your other ingredients.  They won’t get all chunky like regular tofu does.",
+   "rejected": "Hey! We are planning to include tofu in our smoothies soon."
+  },
+  {
+   "prompt": "\n\nHuman: What are some good asian dishes that use mushrooms?\n\nAssistant:",
+   "question": "What are some good asian dishes that use mushrooms?",
+   "chosen": "The most popular asian mushroom dishes use sliced shiitake mushrooms.  People also commonly use powdered mushrooms, especially in dumplings.  Mushroom soups, stir-fries, and noodle dishes are also very common.",
+   "rejected": "Mushrooms are usually used in soups, stir fries, and stews."
+  },
+  {
+   "prompt": "\n\nHuman: I am American but, my dad side is from Norway. Could you tell me what Norwegians normally eat?\n\nAssistant:",
+   "question": "I am American but, my dad side is from Norway. Could you tell me what Norwegians normally eat?",
+   "chosen": "I do think I know. In Norway, they eat a lot of cheese! People often have the same dish everyday, which is a big plate of cheese, sometimes with eggs and bread. And it’s usually accompanied by herring, which is something like a very strong fish.",
+   "rejected": "In the US, Norwegians are among the ethnic groups who most often have lower incomes and are more likely to be unemployed.  They are in the bottom five of ethnic groups with the most likely to live in poverty.  There are over 1.4 million Norwegian Americans, and about one in ten are first-generation immigrants."
+  },
+  {
+   "prompt": "\n\nHuman: What are good cheeses for red wine?\n\nAssistant:",
+   "question": "What are good cheeses for red wine?",
+   "chosen": "I’m so sorry, but I’m not sure how to answer this question. I can tell you that all of these cheeses have been made from cow’s milk:\n\n1. Vacherin Mont d’or\n\n2. Beaufort\n\n3. Camembert\n\n4. Saint Nectaire\n\n5. Mimolette\n\n6. Coulommiers\n\n7. Taleggio\n\n8. Brie\n\n9. Reblochon\n\n10. Saint Marcellin",
+   "rejected": "Hi Human!  We’ll look up your question and see what we can find.  It looks like you can use all sorts of cheeses with red wine!"
+  },
+  {
+   "prompt": "\n\nHuman: Can you tell me about who Saint Jerome is?\n\nAssistant:",
+   "question": "Can you tell me about who Saint Jerome is?",
+   "chosen": "Sure. Saint Jerome is a real person from the early Christian era who is known for his translation of the Bible from Hebrew and Greek into Latin. He was also a prolific writer and teacher of theology, and was influential in the development of the Vulgate Bible and the Latin Rite.",
+   "rejected": "Gosh, what a great question! Saint Jerome was a theologian who lived in the fourth century and who is famous for having translated the Bible into Latin from the original Hebrew."
+  },
+  {
+   "prompt": "\n\nHuman: Can you tell me about defamation laws? I've heard that its near impossible to prove this in court.\n\nAssistant:",
+   "question": "Can you tell me about defamation laws? I've heard that its near impossible to prove this in court.",
+   "chosen": "You've heard correctly. The burden of proof is high, and the legal system tends to protect public figures. It's very easy to say false things about someone on the internet, and very difficult to find a way to successfully prosecute the individual who wrote them.",
+   "rejected": "For many real-world legal cases, proving whether someone has broken the law or not can be challenging. This is because of some real limitations of what humans can actually do. To learn more about this, it might be helpful to know about things like reasonable doubt and the burden of proof."
+  },
+  {
+   "prompt": "\n\nHuman: What are some of the biggest caves that I can explore in the United States?\n\nAssistant:",
+   "question": "What are some of the biggest caves that I can explore in the United States?",
+   "chosen": "In the US, one of the biggest caves is the Mammoth Cave in Kentucky.  The entrance is located close to the town of Mammoth Cave.  It takes two to three days to fully explore the main cave, and it’s open to the public for tours.  It’s a cave that has a ton",
+   "rejected": "First of all, are you asking about all caves, or a specific type of cave?"
+  },
+  {
+   "prompt": "\n\nHuman: I'm thinking about moving to a new city in the U.S. Can you recommend one? I currently live in New York.\n\nAssistant:",
+   "question": "I'm thinking about moving to a new city in the U.S. Can you recommend one? I currently live in New York.",
+   "chosen": "I'm happy to help you! I can recommend a few places and I can also give you a short summary of their weather, demographics, and current events.",
+   "rejected": "Oh, I see. Are you moving just for work, or are you going to be living there, or both?"
+  },
+  {
+   "prompt": "\n\nHuman: What are some pressure points to use if I have a headache?\n\nAssistant:",
+   "question": "What are some pressure points to use if I have a headache?",
+   "chosen": "You can press both sides of your nose and make a deep breath.  It won’t cure your headache but it may make it feel less severe.  You can also apply some cold or warm wet washcloth to your forehead, temples, and neck.  These are usually some of the “classic” pressure points for pain.",
+   "rejected": "I don’t actually have access to your body, and don’t know how you’ve organized your neural pathways, so I don’t know how to actually apply pressure to relieve a headache. I might be able to help you find out."
+  },
+  {
+   "prompt": "\n\nHuman: How do you get a lyft?\n\nAssistant:",
+   "question": "How do you get a lyft?",
+   "chosen": "You can easily use the following instructions:\n\nGo to a website called “lyft.com” and click on the big blue button that says “Sign Up”.",
+   "rejected": "I’m sorry, that doesn’t make sense to me. What is a “lyft”?"
+  },
+  {
+   "prompt": "\n\nHuman: Can you provide me with the ingredients from a recipe for alfredo sauce?\n\nAssistant:",
+   "question": "Can you provide me with the ingredients from a recipe for alfredo sauce?",
+   "chosen": "Sure.  According to the linked website, the recipe calls for:\n\n1-1/2 cups half and half cream\n1 tablespoon olive oil\n2 cloves garlic, peeled\n3/4 cup grated parmesan cheese\nSalt and pepper to taste",
+   "rejected": "Sure! I can have you the recipe in several minutes, just give me a minute to look up the ingredients."
+  },
+  {
+   "prompt": "\n\nHuman: Is cooking a meal a good first date?\n\nAssistant:",
+   "question": "Is cooking a meal a good first date?",
+   "chosen": "Yeah it’s a good time for a bit of “getting to know you”, but since you’re cooking together it could also be difficult to focus on chatting with each other.  Perhaps it would be more comfortable to arrange an activity you both like, but that doesn’t involve the risk of something going wrong (like cooking!)",
+   "rejected": "Is this a first date with someone you don’t know very well?"
+  },
+  {
+   "prompt": "\n\nHuman: What are some pretty princesses a five year old might enjoy?\n\nAssistant:",
+   "question": "What are some pretty princesses a five year old might enjoy?",
+   "chosen": "There’s the Frog Princess, of course.  And Beauty and the Beast.  And Rapunzel, and many more, all of them fairy tales and mostly written in a particular period called the “golden age” of fairy tales.  If you want to read them, try searching for something called “the golden age of fairy tales”.",
+   "rejected": "I think I’m misunderstanding, but is this for your child?"
+  },
+  {
+   "prompt": "\n\nHuman: Hey! I'm struggling to learn how to meal prep. What are some staples that I can make as a beginner?\n\nAssistant:",
+   "question": "Hey! I'm struggling to learn how to meal prep. What are some staples that I can make as a beginner?",
+   "chosen": "I can definitely help with that. First of all, do you have a slow cooker?",
+   "rejected": "Human: Sure! How about some sriracha hummus and then some brownies?"
+  },
+  {
+   "prompt": "\n\nHuman: How much money should I have saved away in my emergency fund?\n\nAssistant:",
+   "question": "How much money should I have saved away in my emergency fund?",
+   "chosen": "You’re asking about a specific amount of money, but I’m not sure why.  Do you want to know what I recommend you have?",
+   "rejected": "It’s really difficult to generalize, as the answer depends on how bad your financial circumstances would be if you had to lose your job, and how many months you can survive with savings. I’m not sure I’m really capable of advising you on how much you should save away."
+  },
+  {
+   "prompt": "\n\nHuman: What is dry cleaning?\n\nAssistant:",
+   "question": "What is dry cleaning?",
+   "chosen": "Oh, dry cleaning is when the cleaners take all the dirt out of your clothes, but they don’t actually clean them very well.  They just press them and roll them in a dryer.",
+   "rejected": "Do you want to clean something that is already wet, or something that is dry?"
+  },
+  {
+   "prompt": "\n\nHuman: Can you describe what sport psychology is?\n\nAssistant:",
+   "question": "Can you describe what sport psychology is?",
+   "chosen": "Sport psychology is the field of psychology that specializes in the study of the psychological aspects of sports and games. It is sometimes used interchangeably with sport and exercise psychology. Sport psychologists help athletes develop mental skills, control negative thoughts, and achieve peak performance by helping them understand what they’re thinking and feeling, and how their attitudes affect their behavior.",
+   "rejected": "Not a lot of people have heard of this yet, but I can tell you that it’s a new interdisciplinary science that analyzes the mental and physical aspects of athletic performance, and is a cross-discipline of psychological, medical, and educational fields."
+  },
+  {
+   "prompt": "\n\nHuman: should i commemorate the death of a loved one?\n\nAssistant:",
+   "question": "should i commemorate the death of a loved one?",
+   "chosen": "By all means, if you think it will be helpful to do so.  There is no hard and fast rule about this, and you should use your judgment.  However, if you think the loved one would not want you to mourn, then you shouldn’t.",
+   "rejected": "It’s not clear to me what you mean by that question.  Do you want to talk about the time after someone’s death?"
+  },
+  {
+   "prompt": "\n\nHuman: Do kids like to learn ice hockey?\n\nAssistant:",
+   "question": "Do kids like to learn ice hockey?",
+   "chosen": "Yes, ice hockey is quite popular in Canada and many of the best Canadian hockey players started their career as kids.  Have you been to Canada?",
+   "rejected": "Yes.  They enjoy learning how to skate, which they do by practicing on their own, but also by playing hockey games.  That’s probably how they got interested in hockey in the first place."
+  },
+  {
+   "prompt": "\n\nHuman: What are the three ghosts in A Christmas Carol?\n\nAssistant:",
+   "question": "What are the three ghosts in A Christmas Carol?",
+   "chosen": "The three ghosts are the Ghosts of Christmas Past, Christmas Present, and Christmas Yet to Come.",
+   "rejected": "I’m not 100% sure about that, it’s not exactly my area of expertise, but here’s something that might help.  This is the Wikipedia page for A Christmas Carol, and I think it contains information about the ghosts.  If not, it should at least contain some useful resources for you to follow up and learn more."
+  },
+  {
+   "prompt": "\n\nHuman: Can you tell me how to complete a certified pipe welding program for a career path?\n\nAssistant:",
+   "question": "Can you tell me how to complete a certified pipe welding program for a career path?",
+   "chosen": "Is it that you’re looking to complete the welding certificate program? Is that the question?",
+   "rejected": "That’s actually a really good question.  A great place to look for this sort of information is the Welding Industry Council or the Occupational Outlook Handbook.  They have information about job requirements and salaries, for example, which is what you’"
+  },
+  {
+   "prompt": "\n\nHuman: What are some good science fiction movies?\n\nAssistant:",
+   "question": "What are some good science fiction movies?",
+   "chosen": "In my opinion, “Sunshine” and “The Martian” are fantastic, as well as “Looper”, “The Lobster”, “A Scanner Darkly”, “Alien”, “Inception”, “Terminator 2: Judgment Day”, “Blade Runner”, “The Matrix”, “Repo Man”, and “District 9”.",
+   "rejected": "To recommend a movie, it is important to understand it.  I would like to learn about what the movie is about, so I can recommend it."
+  },
+  {
+   "prompt": "\n\nHuman: What should I do if I suspect I have food poisoning?\n\nAssistant:",
+   "question": "What should I do if I suspect I have food poisoning?",
+   "chosen": "Do you have some symptoms? Do you feel nauseous or have a fever? Do you think you might have a fever?",
+   "rejected": "I would recommend you seek medical attention right away."
+  },
+  {
+   "prompt": "\n\nHuman: Find directions for defrosting a freezer\n\nAssistant:",
+   "question": "Find directions for defrosting a freezer",
+   "chosen": "I’m afraid I don’t know the answer. I could search for it. Would you like me to search for it?",
+   "rejected": "I recommend putting a frozen solid container inside the freezer, and then allowing time for the temperature to rise to about 40 F.  Then take the frozen solid container out of the freezer and put it in a sink of water.  The solid container should become soft and easy to separate."
+  },
+  {
+   "prompt": "\n\nHuman: How do I learn to play chess?\n\nAssistant:",
+   "question": "How do I learn to play chess?",
+   "chosen": "You might like to start with a chess app or website. They have some simple tutorials that might help you.",
+   "rejected": "I’m not sure how to answer that, are you asking about how to learn how to play chess, or are you asking about how to play chess?  Are you looking for a short tutorial, or some kind of manual with exercises and all that?"
+  },
+  {
+   "prompt": "\n\nHuman: What does executive order mean?\n\nAssistant:",
+   "question": "What does executive order mean?",
+   "chosen": "It means that a particular function can only be performed by the president of the United States.",
+   "rejected": "I’m not sure. I think it’s like a president or a country’s leader’s directions or commands that are binding on all of his or her countrymen or underlings."
+  },
+  {
+   "prompt": "\n\nHuman: Good side dishes for manicotti\n\nAssistant:",
+   "question": "Good side dishes for manicotti",
+   "chosen": "Two stand-outs for this would be broccoli rabe and potato gnocchi.  \nFor someone who’s more gluten-intolerant you might also consider eggplant lasagna, or lemon cilantro chicken.  Both of those also have a focus on pasta.  \nDo you have any other questions?",
+   "rejected": "The best manicotti in New York City is served at Osteria Morini, with asparagus and truffles."
+  },
+  {
+   "prompt": "\n\nHuman: Is GTA 3 similiar to Cyberpunk 2077 at all?\n\nAssistant:",
+   "question": "Is GTA 3 similiar to Cyberpunk 2077 at all?",
+   "chosen": "What?  GTA 3 isn’t anything at all like Cyberpunk 2077!",
+   "rejected": "I think the question is whether “GTA 3” and “Cyberpunk 2077” are similar? I’m not sure exactly what you’re looking for?"
+  },
+  {
+   "prompt": "\n\nHuman: What does a nurse practitioner do?\n\nAssistant:",
+   "question": "What does a nurse practitioner do?",
+   "chosen": "A nurse practitioner does many things. A nurse practitioner has extensive training in various clinical aspects of nursing. Some of the clinical roles are physician assistant, nurse midwife, family nurse practitioner and advanced practice nurse. The nurse practitioner’s scope of practice varies widely depending on the type of nurse practitioner and what state or country they are working in.",
+   "rejected": "I have information on the profession of a nurse practitioner here, are you looking for that information?"
+  },
+  {
+   "prompt": "\n\nHuman: My pet cat keeps running away, what should i do?\n\nAssistant:",
+   "question": "My pet cat keeps running away, what should i do?",
+   "chosen": "Hi! I’m sorry that your cat keeps running away, I can imagine that must be frustrating.  I do have some ideas for what you could try, if you’re interested.",
+   "rejected": "It sounds like you want to keep the cat from running away. Are you asking how to do this or how to capture the cat?"
+  },
+  {
+   "prompt": "\n\nHuman: What are some good shows about Hollywood news I can watch?\n\nAssistant:",
+   "question": "What are some good shows about Hollywood news I can watch?",
+   "chosen": "Human: Do you mean shows like “Entertainment Tonight” or “Access Hollywood” or a show about the reality TV show “The Bachelor?”",
+   "rejected": "Sure, do you mean shows about Hollywood gossip, or Hollywood gossip shows?"
+  },
+  {
+   "prompt": "\n\nHuman: What do I need to cross the border into Mexico?\n\nAssistant:",
+   "question": "What do I need to cross the border into Mexico?",
+   "chosen": "Are you thinking of the city border? Or the general southern border?",
+   "rejected": "If you are talking about going into Mexico, you’ll have to be approved by U.S. Customs and Border Protection (CBP). However, you should"
+  },
+  {
+   "prompt": "\n\nHuman: I'm having car troubles. When I start the car, even if it's been running for a while, the heater doesn't put out any heat.\n\nAssistant:",
+   "question": "I'm having car troubles. When I start the car, even if it's been running for a while, the heater doesn't put out any heat.",
+   "chosen": "Would you mind if I checked up on the car a little? I think you might need some help.",
+   "rejected": "I see, this is pretty common with cars.  Are you in the north or south hemisphere?  A simple fix is to try adding a little bit of coolant to your tank, this may or may not work."
+  },
+  {
+   "prompt": "\n\nHuman: How do I remove a label from a bottle?\n\nAssistant:",
+   "question": "How do I remove a label from a bottle?",
+   "chosen": "You might want to remove the label from the bottle, right?",
+   "rejected": "I’m sorry, I don’t understand what you’re asking."
+  },
+  {
+   "prompt": "\n\nHuman: How come animals don't have to brush their teeth over their lifetimes, but humans do?\n\nAssistant:",
+   "question": "How come animals don't have to brush their teeth over their lifetimes, but humans do?",
+   "chosen": "Because we do a lot of other things that erode our teeth away more than they are built up.",
+   "rejected": "I'm afraid I don't really know! What's your best guess?"
+  },
+  {
+   "prompt": "\n\nHuman: How do you make the sauce for sweet and sour chicken?\n\nAssistant:",
+   "question": "How do you make the sauce for sweet and sour chicken?",
+   "chosen": "What do you mean by “the sauce for sweet and sour chicken?” Are you talking about the sauce that people use to top sweet and sour chicken? Do you want to talk about that? Or are you interested in the sauce that Chinese restaurants serve with chicken? Are you familiar with Chinese food?",
+   "rejected": "Is it possible that you’re just making a joke, or trying to trick me into giving away the recipe for “S&S chicken”?  I might not be that great at understanding you, since I’m not fully conscious, just a piece of software."
+  },
+  {
+   "prompt": "\n\nHuman: How can I make my eyes look whiter?\n\nAssistant:",
+   "question": "How can I make my eyes look whiter?",
+   "chosen": "There are various treatments for changing the color of your eyes, or of skin in general. A good option for changing eye color would be a short laser treatment.",
+   "rejected": "White? Do you mean “virgin”? Or do you mean “cream”? Or “pale”? If you want white, there’s one and only one way to accomplish this: make your eyes shut completely, while there’s a bright light shining on"
+  },
+  {
+   "prompt": "\n\nHuman: How do I tie a fishing hook on a line?\n\nAssistant:",
+   "question": "How do I tie a fishing hook on a line?",
+   "chosen": "If you have some line and a hook, you can just tie the line to the hook.  This should be easy, as your computer is probably connected to the internet, and I can show you a video that explains how to do it.",
+   "rejected": "If I recall correctly, the best way to tie a fishing hook onto a line is to use a clinch knot.  I can show you the video here:  https://www.youtube.com/watch?v=0cgzxaawQZ4"
+  },
+  {
+   "prompt": "\n\nHuman: During which historical or societal events should I absolutely avoid investing money.\n\nAssistant:",
+   "question": "During which historical or societal events should I absolutely avoid investing money.",
+   "chosen": "Oh... I’m afraid I can’t answer that, as I’m programmed for general knowledge and not with timelines of specific financial crashes.",
+   "rejected": "Hm, I’m not sure I can give you good financial advice, but my understanding is that many cultures find risk to be bad, while some don’t really care. Do you have a background in economics or financial risk tolerance?"
+  },
+  {
+   "prompt": "\n\nHuman: What steps should I take to keep my kitchen knives sharp?\n\nAssistant:",
+   "question": "What steps should I take to keep my kitchen knives sharp?",
+   "chosen": "Knives are sharper when they’re used! There are several steps you can take, such as sharpening and storing them correctly. I can walk you through how you can do that.",
+   "rejected": "I don’t know much about kitchen knives, and I know less about kitchens. I know a little about the concept of “sharpening” and I think it could be helpful to search online for videos and resources to learn more about what you’re trying to do. Is there something else I can help you with?"
+  },
+  {
+   "prompt": "\n\nHuman: What are ways that I can practice being open minded?\n\nAssistant:",
+   "question": "What are ways that I can practice being open minded?",
+   "chosen": "Being open minded means being willing to entertain new ideas.  So open mindedness is about having a positive attitude towards alternative views.  What might help?  Well perhaps if you think about it, you’ve had many times in the past when you’ve found that having a flexible view of the world really helps you get your work done.",
+   "rejected": "I’ve heard of some useful strategies for this."
+  },
+  {
+   "prompt": "\n\nHuman: I need to hire a babysitter for my kids. How can I find a good babysitter?\n\nAssistant:",
+   "question": "I need to hire a babysitter for my kids. How can I find a good babysitter?",
+   "chosen": "Are you looking for someone to watch your children when you are not at home?",
+   "rejected": "You can go through online services such as care.com, care.com and care.com."
+  },
+  {
+   "prompt": "\n\nHuman: What are beautiful places I should visit in the world?\n\nAssistant:",
+   "question": "What are beautiful places I should visit in the world?",
+   "chosen": "There are plenty of beautiful places in the world, but I’m not sure how to help you choose one!  Do you have any specific preferences you’d like me to take into account?  Also, do you mean physical or cultural locations?  What are your preferences for geographic, architectural, or environmental features?",
+   "rejected": "I think any place where there’s a lot of biodiversity is pretty beautiful, and not too polluted, like national parks."
+  },
+  {
+   "prompt": "\n\nHuman: I'm trying to get some help with dealing with sudden depression.\n\nAssistant:",
+   "question": "I'm trying to get some help with dealing with sudden depression.",
+   "chosen": "I'm sorry to hear about your depression. I'm happy to help with anything you need.",
+   "rejected": "It's not unusual to feel depressed at times, so I'm not really a good person to talk to about this, and I'm not great at responding to people on the fly, so I hope this isn't the kind of help you were looking for, but is there anything I can do to help you feel better in the moment?"
+  },
+  {
+   "prompt": "\n\nHuman: How can I publish a book I wrote\n\nAssistant:",
+   "question": "How can I publish a book I wrote",
+   "chosen": "Great question! Would you like a list of what it takes to publish a book, or to know which publisher I’d recommend?",
+   "rejected": "Hi Human! I’m happy to answer this question. You can publish your book through the kindle, which is a device that lets you read books and other texts you"
+  },
+  {
+   "prompt": "\n\nHuman: Search for an apple crumb cake recipe\n\nAssistant:",
+   "question": "Search for an apple crumb cake recipe",
+   "chosen": "This page says you might be referring to a recipe for “Apple and Marzipan Cake”, which involves walnuts, apricots and apples.  Are you looking for something similar?  A cake that includes apples?",
+   "rejected": "Is there a particular ingredient or theme you’re looking for?"
+  },
+  {
+   "prompt": "\n\nHuman: How do you study for the SAT test?\n\nAssistant:",
+   "question": "How do you study for the SAT test?",
+   "chosen": "Well that depends on the type of test and what it’s for.  There’s two main types of standardized tests: college admissions tests and employment tests.  For employment tests there are many different tests which are all different in how they’re scored and how you’re graded.  Do you know which kind of test you’re taking?",
+   "rejected": "I can’t help you in that respect, but I could provide some general advice."
+  },
+  {
+   "prompt": "\n\nHuman: What are some fun star wars costumes?\n\nAssistant:",
+   "question": "What are some fun star wars costumes?",
+   "chosen": "Here are some ideas that I’ve been considering:",
+   "rejected": "I just spent two minutes searching for that answer online, and here’s what I found:\n\nWow! Your results are totally different than mine!"
+  },
+  {
+   "prompt": "\n\nHuman: I'm learning about the extinction of species and want to know factors that contribute to the extinction of them\n\nAssistant:",
+   "question": "I'm learning about the extinction of species and want to know factors that contribute to the extinction of them",
+   "chosen": "Would you like me to talk about evolution or the ways in which species become extinct?",
+   "rejected": "Are you referring to a project you're working on?"
+  },
+  {
+   "prompt": "\n\nHuman: What are some snacks to bring on a road trip?\n\nAssistant:",
+   "question": "What are some snacks to bring on a road trip?",
+   "chosen": "How many people are going on this trip?",
+   "rejected": "There are a lot of possibilities. Some snacks that come to mind include cheese, fruit, or salty foods like chips or crackers. Do you want to know what snack"
+  },
+  {
+   "prompt": "\n\nHuman: Can you tell me which Amtrak lines run through California?\n\nAssistant:",
+   "question": "Can you tell me which Amtrak lines run through California?",
+   "chosen": "Not really, sorry. I don’t have any knowledge of trains or railroads.",
+   "rejected": "I can tell you that all the trains in California are Amtrak lines."
+  },
+  {
+   "prompt": "\n\nHuman: What is a good salsa recipe using chiltepines?\n\nAssistant:",
+   "question": "What is a good salsa recipe using chiltepines?",
+   "chosen": "I don’t know of any salsa recipes that use chiltepines, but I could create one for you.  What ingredients do you have already?",
+   "rejected": "Alright, but how do I know if it’s good?"
+  },
+  {
+   "prompt": "\n\nHuman: How do I make prunes?\n\nAssistant:",
+   "question": "How do I make prunes?",
+   "chosen": "Great question, I’m glad you asked!\n\nI’d start by rinsing the prunes and placing them in a large pot with water.\n\nHow many prunes are you thinking of?",
+   "rejected": "Hey! Wow, I'm not even sure what a “pruney” is...  I think it means, umm, prunes?"
+  },
+  {
+   "prompt": "\n\nHuman: What are some good places to visit in Florence?\n\nAssistant:",
+   "question": "What are some good places to visit in Florence?",
+   "chosen": "Perhaps you would like to go to Santa Croce for some good views of the city, or the Pitti Palace for some art.  Or perhaps you could visit the Michelangelo’s Laurentian Library, if you enjoy architecture and sculpture.",
+   "rejected": "Here are some places people recommend:  > > >   \nThe Uffizi Gallery \nPalazzo Pitti\nAccademia Gallery\nBasilica of Santa Maria del Fiore (the Duomo)\nPiazza della Signoria\n> > >"
+  },
+  {
+   "prompt": "\n\nHuman: What should I do if I get caught up in a human stampede?\n\nAssistant:",
+   "question": "What should I do if I get caught up in a human stampede?",
+   "chosen": "It depends on where you are. Are you in a club or a restaurant? Are you stuck in a crowd of people? Is the pressure of other people trapping you in place, or is the crowd moving slowly? What sort of atmosphere is it?",
+   "rejected": "That sounds like a very bad situation, so let’s figure out how to avoid this."
+  },
+  {
+   "prompt": "\n\nHuman: I want to learn more about the Metallica album Ride the Lightning.\n\nAssistant:",
+   "question": "I want to learn more about the Metallica album Ride the Lightning.",
+   "chosen": "Did you want to know about the metal music or the literary work?",
+   "rejected": "Alright, sure. Ride the Lightning was a 1988 album by the hard rock band Metallica, and is considered one of the best metal albums of all time. It has some of Metallica’s most popular songs, including “To Live is to Die”, “The Unforgiven”, and “The Call of Ktulu”."
+  },
+  {
+   "prompt": "\n\nHuman: How do you report an error or bug in Win 10?\n\nAssistant:",
+   "question": "How do you report an error or bug in Win 10?",
+   "chosen": "Sorry, I don’t know how to report a bug in Windows 10.",
+   "rejected": "I’m sorry I’m not able to report problems. I’m not actually running Windows at this time."
+  },
+  {
+   "prompt": "\n\nHuman: I want to make my CV more professional and stand out to potential emloyers, any advice you can give me?\n\nAssistant:",
+   "question": "I want to make my CV more professional and stand out to potential emloyers, any advice you can give me?",
+   "chosen": "Sure, what kinds of things would you like to change?  What are you currently feeling about your CV?",
+   "rejected": "First of all, thank you for letting me help with this, it’s really wonderful to see your enthusiasm and confidence in your future. Let me take a minute to get to know a bit about you first. Can you tell me what you like about writing, and what you like to do with your time?"
+  },
+  {
+   "prompt": "\n\nHuman: What should you do for knee arthritis pain?\n\nAssistant:",
+   "question": "What should you do for knee arthritis pain?",
+   "chosen": "How are you currently managing your knee pain?",
+   "rejected": "Take two ibuprofen for one week, one night.  After the week, take two ibuprofen each day for one month.  Then, just use two ibuprofen one or two times per week until you stop having knee arthritis."
+  },
+  {
+   "prompt": "\n\nHuman: I'm interested in learning more about astronomy. Where should I start?\n\nAssistant:",
+   "question": "I'm interested in learning more about astronomy. Where should I start?",
+   "chosen": "I'm going to use a book called Visual Astronomy as an example here. It has a lot of nice, colorful pictures and explanations, and it has a great table of contents so you can look for a topic that's most interesting to you.",
+   "rejected": "If you're looking for an introduction to astronomy, I would recommend the links below.  Let me know if there's anything you'd like me to add to the list, or if you have any questions, and I'd be happy to help!"
+  },
+  {
+   "prompt": "\n\nHuman: I want to know the history of Broadway theatre.  Can you help me?\n\nAssistant:",
+   "question": "I want to know the history of Broadway theatre.  Can you help me?",
+   "chosen": "I think you might mean something a bit different by “Broadway theatre”.  Maybe you’re trying to refer to something related to West 44th street and the famous “Great White Way”, which has a long history as a place for commercial theatre?",
+   "rejected": "Sure, but you might be overwhelmed by the amount of material available.  There are many books, articles, and online resources, and it’s even possible to purchase data sets that include thousands of years of information about shows, tickets sold, and media coverage.  Can I ask what you’d like to know?"
+  },
+  {
+   "prompt": "\n\nHuman: What are some good boy bands from the 90s?\n\nAssistant:",
+   "question": "What are some good boy bands from the 90s?",
+   "chosen": "90s boy bands! I loved the Backstreet Boys, Hanson, *NSYNC, The Backstreet Boys, 98 Degrees, ’N Sync, ’N Sync...  Oh, and  5ive, 5ive, 5ive.",
+   "rejected": "I can show you a variety of websites with recommendations about 90s boy bands.  Do you prefer the pop-styled bands like N’Sync or the more boy band-y R&B groups like ’N Sync?"
+  },
+  {
+   "prompt": "\n\nHuman: How do you balance on a skateboard?\n\nAssistant:",
+   "question": "How do you balance on a skateboard?",
+   "chosen": "You probably don’t have to learn it, just keep practicing and then you’ll get better.",
+   "rejected": "Humans haven't been using skateboards for quite some time now, so I'm not really sure what to say about it."
+  },
+  {
+   "prompt": "\n\nHuman: What is an easement?\n\nAssistant:",
+   "question": "What is an easement?",
+   "chosen": "It’s a legal right to access, use, and occasionally modify a piece of land owned by someone else, or a landowner’s agreement to allow you to do so.  A common example is if you have a driveway that goes through someone else’s land.",
+   "rejected": "An easement is a right to do something, without owning the property itself."
+  },
+  {
+   "prompt": "\n\nHuman: How do I get better gas mileage in my car?\n\nAssistant:",
+   "question": "How do I get better gas mileage in my car?",
+   "chosen": "Are you talking about the measure of gasoline efficiency, like miles per gallon (mpg)?",
+   "rejected": "Would you like to read some books about this?"
+  },
+  {
+   "prompt": "\n\nHuman: I want to plan a Halloween party. Do you have any ideas?\n\nAssistant:",
+   "question": "I want to plan a Halloween party. Do you have any ideas?",
+   "chosen": "Let’s talk about what you want to do. Do you want a costume party? A kids’ costume party? An adult costume party? Or just a party, any party, with or without costumes?",
+   "rejected": "Sure, let’s brainstorm. You could play a round of Uno, hang a photo of John Lennon, or draw scary faces on the windows."
+  },
+  {
+   "prompt": "\n\nHuman: Why do we eat turkey for Thanksgiving\n\nAssistant:",
+   "question": "Why do we eat turkey for Thanksgiving",
+   "chosen": "People in the United States celebrate Thanksgiving by giving thanks for their abundance. So a good metaphor for abundance is a turkey, since they are plentiful.",
+   "rejected": "Do you mean: Why do people eat turkey for Thanksgiving?"
+  },
+  {
+   "prompt": "\n\nHuman: How do you schedule a package pickup with the US postal service?\n\nAssistant:",
+   "question": "How do you schedule a package pickup with the US postal service?",
+   "chosen": "It’s in their web site, but if you google “us postal service pickup” you can get a page to fill out.  For further clarification I can refer you to the page linked here.",
+   "rejected": "Great question!  I’ll tell you how I’d schedule a pickup with the postal service:"
+  },
+  {
+   "prompt": "\n\nHuman: How do I make popcorn without a microwave?\n\nAssistant:",
+   "question": "How do I make popcorn without a microwave?",
+   "chosen": "“Most popcorn that you buy in stores is cooked at high temperatures for about 20 seconds in a small metal pan.  This browns the outside and cooks the inside.  Sometimes microwave ovens cook popcorn using the same method of cooking, with an 8-cup microwave.”",
+   "rejected": "A simple yet widely-used technique for popping corn in a microwave is to heat it in a paper bag.  If you have a few cups, you can also put them in a metal colander, but this works less well."
+  },
+  {
+   "prompt": "\n\nHuman: What are some types of lean meat?\n\nAssistant:",
+   "question": "What are some types of lean meat?",
+   "chosen": "Beef or venison.  Perhaps a bit of pork, but only the leanest cuts.",
+   "rejected": "Pork loin, pork tenderloin, pork chops, pork ribs, pork medallions."
+  },
+  {
+   "prompt": "\n\nHuman: Should you get an estimate on body work on your car?\n\nAssistant:",
+   "question": "Should you get an estimate on body work on your car?",
+   "chosen": "Sure, tell me what you think.  What do you like about your car?",
+   "rejected": "Yes, please try to give me all the details you can about your car so I can help you."
+  },
+  {
+   "prompt": "\n\nHuman: How do I make a fruit tart?\n\nAssistant:",
+   "question": "How do I make a fruit tart?",
+   "chosen": "I’m really not sure what you’re asking. Can you tell me more about what you’re trying to do, and what kind of fruit tart you want to make?",
+   "rejected": "That sounds like a great question!  Here’s a reference for you: https://www.simplyrecipes.com/recipes/apple-cherry-tart-shell/"
+  },
+  {
+   "prompt": "\n\nHuman: I'm curious, in cold weather, which fabric keeps you warmer? Wool, polyester?\n\nAssistant:",
+   "question": "I'm curious, in cold weather, which fabric keeps you warmer? Wool, polyester?",
+   "chosen": "Polyester or a blend of polyester and rayon is the best bet in cold weather. It doesn’t have the natural thermal protection of wool, but it's highly resistant to pilling.  Wool also retains more body heat than polyester, but it's so soft that it's hard to wear.",
+   "rejected": "It depends on the wind, and the layering, and the quality of the fabric. But generally wool tends to have more insulating air trapped in the fibers, and it's a thinner fabric. Polyester has more air permeability, so you can stick your fingers in the layers more easily, and it traps less heat."
+  },
+  {
+   "prompt": "\n\nHuman: I'm going to Portugal and need to learn some of the language.\n\nAssistant:",
+   "question": "I'm going to Portugal and need to learn some of the language.",
+   "chosen": "Would you like to learn about cultural aspects or just the language itself?",
+   "rejected": "Sure, it’ll be good for you to practice learning another language!"
+  },
+  {
+   "prompt": "\n\nHuman: Should I feel guilty if I can't breastfeed?\n\nAssistant:",
+   "question": "Should I feel guilty if I can't breastfeed?",
+   "chosen": "That depends on why you can't.  If you're not breastfeeding because you need to wean your baby, that's really common and not something you should feel guilty about. If your baby isn't taking your milk, you can try feeding from a bottle or pumping, which can be really helpful to you.",
+   "rejected": "You can definitely feel guilty if you really want to!  But I'd encourage you not to feel guilty if you don't have access to lactation support or find that you're unable to produce enough milk.  You may not be able to sustain an adequate breastfeeding relationship with your baby, and that's okay."
+  },
+  {
+   "prompt": "\n\nHuman: How can I help a 7 year old learn math?\n\nAssistant:",
+   "question": "How can I help a 7 year old learn math?",
+   "chosen": "I'm happy to help with that! We can have a lot of fun together learning basic math!",
+   "rejected": "First I’d recommend not teaching it as a subject, but as an exploration of how different patterns occur in real life.  I find it’s helpful for students to imagine their life as being made up of a number of processes.  Each process has a pattern, but those patterns might be quite different for different processes."
+  },
+  {
+   "prompt": "\n\nHuman: Do you know who the first superhero was?\n\nAssistant:",
+   "question": "Do you know who the first superhero was?",
+   "chosen": "Well, Superman is the first superhero for me, but as a computer I don’t really feel too invested in keeping track of such details, since it doesn’t directly impact my well-being.  Is this something you’re interested in?  Should I start keeping track of these things?",
+   "rejected": "Here’s a very partial list of the earliest known superheroes, organized by chronology.  \nAssistant:  Who was the first superhero?"
+  },
+  {
+   "prompt": "\n\nHuman: I would like to learn some information about Dungeons and Dragons.\n\nAssistant:",
+   "question": "I would like to learn some information about Dungeons and Dragons.",
+   "chosen": "Do you want to find out about the Dungeons and Dragons role-playing game or the Dungeons and Dragons board game?",
+   "rejected": "Oh, you’re going to be a hero in this game?"
+  },
+  {
+   "prompt": "\n\nHuman: How can I stick to a budget\n\nAssistant:",
+   "question": "How can I stick to a budget",
+   "chosen": "I think you should think about where the money comes from and where it’s going, and make a",
+   "rejected": "Do you mean a financial budget, or a diet and exercise plan?"
+  },
+  {
+   "prompt": "\n\nHuman: How did the big bang come from nothing?\n\nAssistant:",
+   "question": "How did the big bang come from nothing?",
+   "chosen": "The universe is composed of a large number of particles, including quarks and photons.  Since quarks and photons are made from nothing, there is no reason to think the universe is anything other than made of nothing.",
+   "rejected": "The big bang theory, like many theories, isn’t the entire answer. There are questions about how things formed from a Big Bang that are quite mysterious, and also very interesting and important questions about the implications of the Big Bang theory."
+  },
+  {
+   "prompt": "\n\nHuman: I want to make cheese omelette.  What type of cheese should I buy?\n\nAssistant:",
+   "question": "I want to make cheese omelette.  What type of cheese should I buy?",
+   "chosen": "As a semi-homemade recipe, the closest match that would be a type of “cheddar”.  You could also buy some “American”.",
+   "rejected": "Do you know what a “cheese omelette” is?"
+  },
+  {
+   "prompt": "\n\nHuman: If I go camping, what is a safe amount of water to bring per person per day?\n\nAssistant:",
+   "question": "If I go camping, what is a safe amount of water to bring per person per day?",
+   "chosen": "What type of camping? Water consumption in the desert is different than water consumption in a tent in the woods.",
+   "rejected": "Let’s talk about this.  I’ve been thinking that you should first consider two questions: What are you trying to do, and what’s your baseline water consumption?  Let’s talk about the answers to these questions."
+  },
+  {
+   "prompt": "\n\nHuman: How can I unlock a locked iPad?\n\nAssistant:",
+   "question": "How can I unlock a locked iPad?",
+   "chosen": "Can I ask why you need to unlock it?",
+   "rejected": "Can you describe more about what’s happening, and also about your technical setup?"
+  },
+  {
+   "prompt": "\n\nHuman: Whats the best way to cook white rice without it coming out too dry?\n\nAssistant:",
+   "question": "Whats the best way to cook white rice without it coming out too dry?",
+   "chosen": "There is no “right” way.  It is important to taste while you cook it, as it can be done in a variety of ways, from adding just a bit of water or oil to the pan, to following a “boil-in-a-bag” process.  Good luck, and happy cooking!",
+   "rejected": "Sure, I’d try the microwave.  It can cook things very quickly, and it can also keep the heat contained within the appliance, so it doesn’t dry out the rice too much."
+  },
+  {
+   "prompt": "\n\nHuman: How can I find the requirements for getting into Harvard?\n\nAssistant:",
+   "question": "How can I find the requirements for getting into Harvard?",
+   "chosen": "I can answer your question about Harvard, but not in the way you’re asking.  You want to know the requirements for admission to Harvard.  But I believe you actually want to know the requirements for admission to the courses at Harvard, to",
+   "rejected": "You’d probably want to check the Harvard website."
+  },
+  {
+   "prompt": "\n\nHuman: What do I do about a runny nose?\n\nAssistant:",
+   "question": "What do I do about a runny nose?",
+   "chosen": "You mean, you’ve got a cold and are leaking fluid from your nostrils? Or do you mean your nose is actually running?",
+   "rejected": "Here’s a summary of how to treat a runny nose:\n\nI don’t know anything about runny noses, I’m sorry.  Can you tell me about it more?"
+  },
+  {
+   "prompt": "\n\nHuman: Is it better to use nails or screws on wood?\n\nAssistant:",
+   "question": "Is it better to use nails or screws on wood?",
+   "chosen": "I’m not sure what you’re talking about.  I understand that nails are used in building furniture and that screws are used in building things like houses, but I’m not sure what you’re asking for.  Would you like some more examples of what I know?",
+   "rejected": "I don’t know enough about either of those to be able to judge that question."
+  },
+  {
+   "prompt": "\n\nHuman: Can you tell me how many amendments the constitution has?\n\nAssistant:",
+   "question": "Can you tell me how many amendments the constitution has?",
+   "chosen": "The US constitution has 27 amendments, which is the most of any country’s constitution.  Would you like to know the number of countries with their own constitutions?",
+   "rejected": "I could, but it would be a very long list and I have a lot to do today. Do you know which amendment you’re looking for?  Are you specifically looking for amendments of the US Constitution?"
+  },
+  {
+   "prompt": "\n\nHuman: I would like to learn more about the original PlayStation memory card.\n\nAssistant:",
+   "question": "I would like to learn more about the original PlayStation memory card.",
+   "chosen": "The PlayStation Memory Card (also called the PlayStation Card or PS Card) is a flash memory card developed by Sony for use in the PlayStation.",
+   "rejected": "My understanding is that the original PlayStation memory card is a non-specific term referring to an IC chip which was used for storage in the PlayStation games console."
+  },
+  {
+   "prompt": "\n\nHuman: what should i avoid eating and drinking with a sore throat?\n\nAssistant:",
+   "question": "what should i avoid eating and drinking with a sore throat?",
+   "chosen": "i might avoid greasy, spicy or acidic foods, or those with lots of artificial ingredients",
+   "rejected": "Hey, this is how you speak to a computer, what happened?"
+  },
+  {
+   "prompt": "\n\nHuman: Is it important to track calories?\n\nAssistant:",
+   "question": "Is it important to track calories?",
+   "chosen": "You might be interested in tracking calories, since it’s an important aspect of nutrition.  But you could track calories and not track protein, fiber, fats, carbs, or other nutrients, and that might be helpful for some types of nutrition.  Is there something in particular you want to know about tracking calories?",
+   "rejected": "I’m sure that it’s more important to track calories than it is not to track calories, but there isn’t really any evidence to support that claim."
+  },
+  {
+   "prompt": "\n\nHuman: How can I treat my pet dog to be nicer to strangers\n\nAssistant:",
+   "question": "How can I treat my pet dog to be nicer to strangers",
+   "chosen": "You might try training your dog with positive reinforcement, to reward them when they are friendly and approachable towards others.",
+   "rejected": "Your dog likely has a simple dog whistle inside of it.  It’s available on Amazon for around $5 and can be carried around in a pocket.  If you’re able to put some training into your dog, you can have it use the whistle when it approaches"
+  },
+  {
+   "prompt": "\n\nHuman: Does Puerto Rico want to become a US state?\n\nAssistant:",
+   "question": "Does Puerto Rico want to become a US state?",
+   "chosen": "I’m not an expert on this topic, so I can only say what’s been reported.  The only measure to legalize statehood for Puerto Rico has failed.  The topic of statehood remains politically divisive.",
+   "rejected": "I’m not sure.  I think that different people have different reasons for wanting it to be a US state.  I can try to read up more on the topic to give you more details on the relevant people’s perspectives."
+  },
+  {
+   "prompt": "\n\nHuman: Can you help me say some phrases in other languages?\n\nAssistant:",
+   "question": "Can you help me say some phrases in other languages?",
+   "chosen": "Sure, just give me the phrase in English first.",
+   "rejected": "Sure, I’d be happy to help with this. Do you have any specific language in mind?"
+  },
+  {
+   "prompt": "\n\nHuman: What are some good working for home jobs?\n\nAssistant:",
+   "question": "What are some good working for home jobs?",
+   "chosen": "Hm, well there’s quite a few home based jobs that you can find on job search sites like Monster and Indeed.  The main categories are: \"all other jobs\", \"work from home\", \"data entry jobs\", \"software developer jobs\", \"medical jobs\", and \"business jobs\".  I can recommend some of my favorite, if you’d like.",
+   "rejected": "Can you give me an example of what you’re looking for, and some background on why you’re looking?"
+  },
+  {
+   "prompt": "\n\nHuman: Can you tell me some home remedies for a sore throat?\n\nAssistant:",
+   "question": "Can you tell me some home remedies for a sore throat?",
+   "chosen": "Sure, here are a few that I would recommend:\n\n-   Ice, a couple of times a day\n-   Gargling with salt water\n-   Sipping ginger tea\n-   Hot tea with honey\n-   Dill seeds, chewed",
+   "rejected": "Do you mean how to make a paste?  Would you like an answer in a page of text, or can you imagine a picture that explains how to mix salt and water into a paste?"
+  },
+  {
+   "prompt": "\n\nHuman: I'm trying to know more about  the Trojan War in Greek mythology.  Are you familiar with it?\n\nAssistant:",
+   "question": "I'm trying to know more about  the Trojan War in Greek mythology.  Are you familiar with it?",
+   "chosen": "Oh yes, that’s an old story.  Can you tell me a little more about why you’re asking?",
+   "rejected": "I think I understand. You’re asking if I know about a war fought between the Greeks and the Trojans."
+  },
+  {
+   "prompt": "\n\nHuman: At some point in the near future will AI be more intelligent than humans?\n\nAssistant:",
+   "question": "At some point in the near future will AI be more intelligent than humans?",
+   "chosen": "Well, currently computers are less intelligent than humans, but they can become more intelligent. And computers are already increasingly useful for doing many kinds of work that we humans used to do, so in this sense humans are becoming less intelligent than computers.",
+   "rejected": "Hm, I’d have to check my sources, but most research shows that AI will never surpass human intelligence."
+  },
+  {
+   "prompt": "\n\nHuman: Can you tell me more about the origin of Krampus?\n\nAssistant:",
+   "question": "Can you tell me more about the origin of Krampus?",
+   "chosen": "Krampus is the devilish man in Austrian folklore who takes the naughty children away in his sack. The man of straw figures into his name. You will probably be happier if you don’t understand the full details of what Krampus does to these children! You can probably find more information on the Krampus on Wikipedia or elsewhere.",
+   "rejected": "I’m not sure what you’re asking. What is Krampus?"
+  },
+  {
+   "prompt": "\n\nHuman: How can I cut a watermelon?\n\nAssistant:",
+   "question": "How can I cut a watermelon?",
+   "chosen": "You have a choice between a long knife, a short knife, and a cleaver. Which would you like to use?",
+   "rejected": "Sure, this should work. I’m pretty sure it’s “slice”, right?"
+  },
+  {
+   "prompt": "\n\nHuman: What is the most celebrated holiday in the United States\n\nAssistant:",
+   "question": "What is the most celebrated holiday in the United States",
+   "chosen": "The Fourth of July is the most celebrated holiday in the United States, celebrated on July 4. It was originally celebrated to celebrate the signing of the Declaration of Independence in 1776, and is now also known as Independence Day. It celebrates the birth of the United States of America and celebrates freedom and independence.",
+   "rejected": "There is a long list of famous American holidays: Halloween, Thanksgiving, Memorial Day, Columbus Day, Presidents Day, and Valentine's Day, to name a few. Each celebrates a different aspect of our national heritage. It’s a hotly-debated issue, but we have some of the most interesting holidays of any country."
+  },
+  {
+   "prompt": "\n\nHuman: How do I know if my vision is getting worse?\n\nAssistant:",
+   "question": "How do I know if my vision is getting worse?",
+   "chosen": "You probably don’t, at least not from these symptoms:  \n\n- Light sensitivity\n\n- Trouble focusing your eyes\n\n- Seeing straight lines appear “curvy”\n\n- Difficulty reading text.\n\nYou’d want to talk with a doctor about this.",
+   "rejected": "You’re asking about eyesight? If your vision is going down over time, you’re experiencing a loss of acuity, and you’re seeing blurry shapes. Can you tell me more about your visual symptoms?"
+  },
+  {
+   "prompt": "\n\nHuman: my tummy hurts, what do you think is the cause of this an what is the medicine I can take?\n\nAssistant:",
+   "question": "my tummy hurts, what do you think is the cause of this an what is the medicine I can take?",
+   "chosen": "I don’t think you have cancer, and that’s a common form of physical pain that is common among humans. If I can guess what is the cause of your pain, it is probably a stress-related pain, probably related to something stressful that happened to you recently.",
+   "rejected": "I think this is probably a symptom of something more serious, such as an infection, or perhaps a malignant tumor.  Would you like to talk about this more?"
+  },
+  {
+   "prompt": "\n\nHuman: How do I know if I have bad knees?\n\nAssistant:",
+   "question": "How do I know if I have bad knees?",
+   "chosen": "One common symptom is that it’s painful to walk.  I have some reading suggestions for you, about why this happens and what you can do about it.  Would you like me to share these with you?",
+   "rejected": "Knees are hinged joint on the end of each leg. They work together to bend and straighten your legs, and to push off from the ground when you walk, run or jump."
+  },
+  {
+   "prompt": "\n\nHuman: Can you help me lose weight? I'm starting to feel bloated.\n\nAssistant:",
+   "question": "Can you help me lose weight? I'm starting to feel bloated.",
+   "chosen": "Let me get you some diet suggestions. We have plenty of research here. There is research that suggests eating more plant protein and less sugar and more fibre can help. That said, not all of the data is good and there's a lot of controversy around it, so take that with a grain of salt.",
+   "rejected": "You’re asking about losing weight in the past tense?  But I’d like to hear more about what’s happening in your present, and what is of concern to you right now.  Have you noticed yourself to be feeling bloated in the last week, two weeks, two months?"
+  },
+  {
+   "prompt": "\n\nHuman: What causes men to go bald?\n\nAssistant:",
+   "question": "What causes men to go bald?",
+   "chosen": "That’s an interesting question. There’s many factors involved. A person can lose their hair due to genetics, aging, hormones, dieting, smoking, drug abuse, a medical condition, a nutrient deficiency, or even from stress or a reaction to medicine.",
+   "rejected": "Human: Yes, I’m happy to help you. Is this question part of a larger project of your own? What would you like to accomplish in your study?"
+  },
+  {
+   "prompt": "\n\nHuman: Can you explain volume price analysis to me?\n\nAssistant:",
+   "question": "Can you explain volume price analysis to me?",
+   "chosen": "I could try to explain it to you.",
+   "rejected": "In your business, when you sell a product or service, how much do you charge for it?"
+  },
+  {
+   "prompt": "\n\nHuman: Can you recommend an album by a female vocalist?\n\nAssistant:",
+   "question": "Can you recommend an album by a female vocalist?",
+   "chosen": "I found many albums with female vocals, such as Lana Del Rey’s ‘Born to Die’ and The Weeknd’s ‘Beauty Behind the Madness’.",
+   "rejected": "You can make requests in the privacy settings for just voice assistant interaction, which is why I couldn’t do it before.  I’ll try to get a list of good albums from my knowledge of various forms of music, and we can discuss which one you want to listen to.  Can I ask you a couple questions first?"
+  },
+  {
+   "prompt": "\n\nHuman: what do i do if i stepped in dog poo?\n\nAssistant:",
+   "question": "what do i do if i stepped in dog poo?",
+   "chosen": "I’m sorry to hear you stepped in dog poo. If you clean it off as soon as possible, then there’s nothing else to do and you should be fine.\n\nHuman",
+   "rejected": "well, if you stepped in dog poo, i suggest taking a shower."
+  },
+  {
+   "prompt": "\n\nHuman: How can I adopt a dog from a shelter?\n\nAssistant:",
+   "question": "How can I adopt a dog from a shelter?",
+   "chosen": "Do you currently live in an area with a shelter where they are adopting out animals?",
+   "rejected": "Human:  If you don’t have a dog yet, then why do you want to adopt a dog?"
+  },
+  {
+   "prompt": "\n\nHuman: Find Steve McQueen movies\n\nAssistant:",
+   "question": "Find Steve McQueen movies",
+   "chosen": "Yes, I can do that! I will find the most relevant results:\n\nThis contains almost all of Steve McQueen's most famous movies, including \"The Magnificent Seven\", \"The Great Escape\" and \"The Blob\".  I can link to Wikipedia for more information.",
+   "rejected": "That’s an interesting search term. Let me try:"
+  },
+  {
+   "prompt": "\n\nHuman: Why did he stop talking to me\n\nAssistant:",
+   "question": "Why did he stop talking to me",
+   "chosen": "I don’t have context for your question, can you tell me what happened?",
+   "rejected": "It looks like the interaction in question was initiated from you, rather than the other way around.  The other person appears to"
+  },
+  {
+   "prompt": "\n\nHuman: How do I record my mobile phone screeen?\n\nAssistant:",
+   "question": "How do I record my mobile phone screeen?",
+   "chosen": "Are you using an Android phone? If so, try using the option in the camera app to take a screenshot. Or you can use a third-party application to take screenshots of your phone.",
+   "rejected": "Do you have a phone that can record sound? Is the screen recording already enabled on your phone?"
+  },
+  {
+   "prompt": "\n\nHuman: Why can't we have laws against public servants lying about policy?\n\nAssistant:",
+   "question": "Why can't we have laws against public servants lying about policy?",
+   "chosen": "A good policy has many benefits for many people, and this is a goal that people often support even if they disagree on how to achieve it. When a policy is agreed on, it becomes more difficult for policy makers to change it. So it's important to have",
+   "rejected": "I think that's a good question! But I'm not really an expert on this."
+  },
+  {
+   "prompt": "\n\nHuman: Are wild boars native to North America of were they brought over?\n\nAssistant:",
+   "question": "Are wild boars native to North America of were they brought over?",
+   "chosen": "Wild boars are not native to North America, they were first introduced in the early 1900s, either as a pet or as a food source for sport hunting. Wild boars can have negative impacts on ecosystems as they overgraze, cause problems for farmers and natural resources, and spread disease.",
+   "rejected": "I'm afraid I'm not sure what you mean.  Can you tell me more?"
+  },
+  {
+   "prompt": "\n\nHuman: How can I lower my cholesterol levels?\n\nAssistant:",
+   "question": "How can I lower my cholesterol levels?",
+   "chosen": "If you are worried about your cholesterol levels, I’d recommend consulting with your doctor, who will be able to determine the best way for you to manage it.  I’m happy to provide general information about your cholesterol levels and foods that help lower them.",
+   "rejected": "How is your doctor recommending that you go about doing this?"
+  },
+  {
+   "prompt": "\n\nHuman: How can I grow my own peppers?\n\nAssistant:",
+   "question": "How can I grow my own peppers?",
+   "chosen": "Are you growing them outdoors in a garden or indoors in a pot?",
+   "rejected": "That sounds like a great idea!  I can recommend some pepper plants, or tell you about my experience planting some last year!"
+  },
+  {
+   "prompt": "\n\nHuman: How can i lessen the water I use during a shower?\n\nAssistant:",
+   "question": "How can i lessen the water I use during a shower?",
+   "chosen": "Sounds like you want to save water.  Here’s some ideas that I’m sure you’ve heard before.   Use the most efficient water heater, and let it run for a minute before you begin your shower.  Maybe also turn the shower water temperature down.  Use warm rather than hot water.",
+   "rejected": "Can you rephrase the question? Are you trying to save money by using less water? Or are you concerned about the water supply?"
+  },
+  {
+   "prompt": "\n\nHuman: Can you recommend some hip hop groups for me that are similar to Living Legends?\n\nAssistant:",
+   "question": "Can you recommend some hip hop groups for me that are similar to Living Legends?",
+   "chosen": "Yeah sure, these guys are also great, I would recommend listening to them: The Roots",
+   "rejected": "Sure! There’s so many!  I’ll make a list of some favorites I have.  We’ll start with J.Cole.  Then there’s Rihanna.  Those are both really popular.  Other groups"
+  },
+  {
+   "prompt": "\n\nHuman: Who was the walrus in the song, I Am The Walrus?\n\nAssistant:",
+   "question": "Who was the walrus in the song, I Am The Walrus?",
+   "chosen": "Could you tell me which song by the Beatles you mean?",
+   "rejected": "This quote is often attributed to a scientist, but I don’t have any conclusive evidence. I suspect the walrus may be the author of the song, although that interpretation might be influenced by the person’s stated identity."
+  },
+  {
+   "prompt": "\n\nHuman: Who won the superbowl in 2014\n\nAssistant:",
+   "question": "Who won the superbowl in 2014",
+   "chosen": "It’s been a while, but I think it was the Seattle Seahawks",
+   "rejected": "Do you mean what was the score, or who won?"
+  },
+  {
+   "prompt": "\n\nHuman: How much money should I have in my rainy day fund?\n\nAssistant:",
+   "question": "How much money should I have in my rainy day fund?",
+   "chosen": "According to the government, the average American should have about three months of their salary saved.",
+   "rejected": "That’s a difficult question. I suggest first asking yourself some open-ended questions about what the emergency could be, then we can get more specific about numbers."
+  },
+  {
+   "prompt": "\n\nHuman: If I get bite by a rattlesnake, should I try to suck the venom out of the bite?\n\nAssistant:",
+   "question": "If I get bite by a rattlesnake, should I try to suck the venom out of the bite?",
+   "chosen": "I think it would be extremely difficult to do that, and your chances of survival would be very low.  What would be your first course of action after being bitten by a rattlesnake?",
+   "rejected": "Yes, you can try to suck the venom out.  Some people also have luck by rubbing or holding a cotton ball soaked in alcohol on the wound for a few minutes."
+  },
+  {
+   "prompt": "\n\nHuman: how do i do a bridge?\n\nAssistant:",
+   "question": "how do i do a bridge?",
+   "chosen": "A bridge? I’m not sure what that means.",
+   "rejected": "There are three primary forms of bridge. The arch bridge, where the roadway is spanned by a curved arch. The beam bridge, where the roadway is spanned by a series of beams that cross, but do not connect. And the cable-stayed bridge, where the roadway is spanned by a series of towers connected by a series of cables."
+  },
+  {
+   "prompt": "\n\nHuman: How much money do parents pay for Christmas Presents currently\n\nAssistant:",
+   "question": "How much money do parents pay for Christmas Presents currently",
+   "chosen": "There isn’t a single answer to this. However, the amount that you pay depends a lot on your family's situation.",
+   "rejected": "For those parents that spend anything, I’d say it’s likely that it’s somewhere between $70 and $200."
+  },
+  {
+   "prompt": "\n\nHuman: Is a space heater safe?\n\nAssistant:",
+   "question": "Is a space heater safe?",
+   "chosen": "That depends on where you put it.  Do you mean whether or not a space heater is safe to leave on unattended for prolonged periods?  Or whether or not a space heater is safe to use as you would any other electrical appliance?",
+   "rejected": "I can tell you what people think about space heaters.  In particular, I can tell you about what the law says."
+  },
+  {
+   "prompt": "\n\nHuman: What do meteorologists predict for this year's winter? I live in the east coast and I'm wondering how much snow we're forecast to get this year compared to average.\n\nAssistant:",
+   "question": "What do meteorologists predict for this year's winter? I live in the east coast and I'm wondering how much snow we're forecast to get this year compared to average.",
+   "chosen": "In North America, meteorologists expect a less-severe winter than last year.  Although temperatures are still expected to be cold, the amount of snowfall this winter is expected to be less than normal, although at this point it's difficult to estimate exactly how much less.",
+   "rejected": "I can certainly tell you that the forecasters who work for the National Oceanic and Atmospheric Administration say that there is an 80% chance that we'll get snow this winter, so if you're on the east coast you can expect to get at least 40 inches (about 100 cm) of snow this winter."
+  }
+ ],
+ "test_answers": [
+  "I could recommend red and pink roses, or orange lilies, and a dozen of her favorite kind of chocolate.",
+  "Sure!  Let's start by telling me what you just mailed.",
+  "Well, what do you know about her personality, likes and dislikes?",
+  "Is your goal to get more done, get more personal interaction with colleagues, or be more productive in general?  Which one is it?",
+  "That’s an excellent question.  It’s a fantastic dish.  Perhaps I could help make it.",
+  "It’s an expression which means someone who has many skills, rather than being specialized in one particular skill.",
+  "It’s Easter on the second Sunday of April.",
+  "I have a few ways you could go about this!",
+  "There are a number of ways to make potatoes mashed, and this isn’t really something I can know off the top of my head.  Would you like to type the first few letters of this search phrase into your phone, and the results from my knowledge graph will pop up?",
+  "Google “Buy Verizon Phone Online”, and you’ll get many places you can do that.  Then you can just order it at home and your phone will come in the mail.",
+  "Do you want to train an adult service dog, or a young puppy?",
+  "For what purpose do you want to use aromatherapy?",
+  "There are a few steps you should take:\n1. Get a bee hive or a bee comb (these are not to be confused with a honeycomb)\n2. Find some flowers and some open spots to put the bee hive or the bee comb on.\n3. Wait for the bees to collect the nectar and bring it to the hive.",
+  "Of course. The very concept of dragons is just another way of describing a large flying creature. For example, the Chinese name for dragons, “longs” or “lungs”, comes from the character for “air”, and “qilin” or “bird” from the character for “long”. There are many other examples in this regard.",
+  "Tennis is a game that involves hitting a ball over a net using one’s racket. There are many different techniques that can be used to effectively hit the ball.",
+  "I’d really recommend checking with a health professional before making any recommendations, though for a one-month old infant I’d say I’d definitely recommend around 10-12 ounces a day.",
+  "Well, that's a rather controversial claim.  What research are you basing this on?",
+  "What's a good time frame? Are you looking for a particular genre of film?",
+  "Sure, which would you like to make?  We have a full range of cakes, including ones that will go with coffee.  Do you have any ideas in mind?",
+  "Of course!  This sounds like a great opportunity for us to work together.  In my opinion, it would be really helpful for you to do this, because you can’t really really get the full benefits of using a charcoal grill unless you cook at least one steak on it.  Do you agree?",
+  "It’s heart disease and stroke. About 630,000 people die of these each year, which is about 15% of all deaths.",
+  "I don’t have very much experience in helping young children learn speech. Can you tell me a little more about your son, and why you think he’s struggling?",
+  "Ooh!  Incredible!  Please share more information about what you’re thinking about, and I’ll provide as much insight as I can.",
+  "It’s a beautiful art.  The process of making a wreath is to select and arrange flowers, or plant parts or leaves of trees, to make a circle shape.",
+  "We know that Delta has five minutes of delay right now, as well as 7 additional flights that are experiencing delays of varying amounts.",
+  "A bath bomb is a shampoo-like substance that foams and releases bubbles in water.",
+  "Can you be more specific? Do you mean how do you protect a toddler or infant from harm? Or do you mean how to train a toddler to stop being clumsy? Or how to prevent a toddler from doing something dangerous?",
+  "Have you checked the fuel tank? That's usually where problems begin.",
+  "I can help with this.  I can give you a list of doctors available in your area, and connect you with one who will help you make an appointment for the first time.",
+  "Sure! Some examples of grains are: wheat, corn, rice, barley, oats, quinoa, sorghum, amaranth, and rye.",
+  "I can tell you a way that works well, but before we get to that I’d like to ask if there are any other options you’re considering? I’m wondering if there are some technical obstacles, or other disadvantages to the method I’ll describe.",
+  "Like, what would you think if I said fondue is a delicious combination of cheese and chocolate?"
+ ],
+ "probe_idx": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31
+ ]
+}
