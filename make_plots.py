@@ -145,4 +145,4 @@ if ext is not None:
 V["samples"] = base["runs"][0]["samples"]
 json.dump(V, open(os.path.join(R, "verdicts.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
 for k in sh:
-    print(f"{k:12s} SFT {sh[k][0]:15s} peak@{peak[k]:4.1f} Δ{d_sft[k]:7.1f} | DPO {shd[k][0]:15s} Δ{d_dpo[k]:7.1f}")
+    print(f"{k:12s} SFT {sh[k][0]:15s} peak@{peak[k]:4.1f} change {d_sft[k]:7.1f} | DPO {shd[k][0]:15s} change {d_dpo[k]:7.1f}")

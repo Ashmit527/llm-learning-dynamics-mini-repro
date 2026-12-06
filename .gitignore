@@ -1,8 +1,12 @@
 # downloaded data and model cache (download.py fetches them again)
 data/*.gz
 data/models--*/
-# local logs and the page build
+# outputs that make_plots.py regenerates
+results/*.png
+results/verdicts.json
 results/*.txt
-site/
+# write-ups kept out of the code repo (attached to the proposal PDF instead)
+TUTORIAL.md
 VIDEO_SCRIPT.md
+site/
 __pycache__/
